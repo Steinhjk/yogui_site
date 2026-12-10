@@ -125,6 +125,12 @@ Jose Arbelaez conserva el cargo y la biografía que ya estaban en el repo; su av
 > - C.7: jerarquía `h1 → h2 → h3` correcta en las 14 páginas. `script.js` reorganizado: Bitácora ya no trae su propio script y usa el común; el resultado del pago se construye con nodos de texto en vez de HTML.
 > - **Eliminado (anotado):** el modal `#modal-pedido` de `tienda/index.html`. Ningún botón lo abría; contenía un formulario hacia formsubmit.co con un correo personal y el texto "cuenta Bancolombia XXXX". Se recupera con `git show 01f23b6:yogui_site/tienda/index.html`.
 >
+> **Ajustes posteriores (misma fecha)**
+> - Traídos de la rama `migracion/2026-09-30` (commit `b15244b`), que esta rama no incluía: las dos cuentas de Instagram (`victoria_merling` profesional y `VicoMerling` personal) en navegación y pie, el fondo de "El jardín de las delicias" en Voces del Camino, y los textos "Niños Santos" / "medicina sagrada", el subtítulo "Uniendo caminos y corazones" y la cita de Psiloyoga.
+> - Imágenes WebP regeneradas a calidad 86–92 (total 4 MB; antes 1,5 MB muy comprimidos).
+> - Inicio: la portada queda sin botones; "Ver servicios" y "Escríbeme" aparecen fijos y pequeños abajo a la derecha al empezar a desplazarse.
+> - Equipo: se quitó la tarjeta de Jose Arbelaez; queda un marcador "-" sin descripción. Foto de "¿Quién soy?" y avatar de Victoria cambiados por otras dos fotos de la misma sesión (`victoria_retrato.webp`, `victoria_sonrisa.webp`).
+>
 > **Sigue pendiente**
 > - C.5 (fotografías reales, íconos de Reiki/Sonoterapia/Meditación, fotos de Bitácora): depende de material tuyo.
 > - C.4, plantilla fija de ficha: las fichas comparten componentes, pero no reordené su contenido ni añadí precios que no existen (Reiki, Sonoterapia y Meditación siguen sin precio ni duración).

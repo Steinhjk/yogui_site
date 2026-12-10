@@ -19,7 +19,12 @@ if (menuToggle && navLinks) {
 // La barra se vuelve opaca al desplazarse
 const navbar = document.querySelector('.navbar');
 if (navbar) {
-    const onScroll = () => navbar.classList.toggle('is-scrolled', window.scrollY > 40);
+    const floating = document.querySelector('.floating-actions');
+    const onScroll = () => {
+        const scrolled = window.scrollY > 40;
+        navbar.classList.toggle('is-scrolled', scrolled);
+        if (floating) floating.classList.toggle('is-visible', scrolled);
+    };
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
 }
