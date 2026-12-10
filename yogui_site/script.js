@@ -2,11 +2,22 @@
 const menuToggle = document.querySelector('.menu-toggle');
 const navLinks = document.querySelector('.nav-links');
 
-if (menuToggle) {
+if (menuToggle && navLinks) {
     menuToggle.addEventListener('click', () => {
-        navLinks.classList.toggle('active');
+        const open = navLinks.classList.toggle('active');
+        menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        menuToggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
     });
 }
+
+// Cerrar modales con la tecla Escape
+document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    document.querySelectorAll('.modal, .pdf-modal').forEach(m => {
+        if (m.style.display && m.style.display !== 'none') m.style.display = 'none';
+    });
+    document.body.style.overflow = 'auto';
+});
 
 // Modal Logic
 function openModal(modalId) {
@@ -138,14 +149,14 @@ function openServiceModal(serviceId) {
     if (modal) {
         // Set dynamic text based on ID (Simple version)
         if (serviceId === 'macro') {
-            title.innerText = "Reserva: SesiÃ³n Macro";
-            desc.innerText = "EstÃ¡s a punto de reservar la SesiÃ³n NiÃ±os Santos ($800.000).";
+            title.innerText = "Reserva: Sesión Macro";
+            desc.innerText = "Estás a punto de reservar la Sesión Niños Santos ($800.000).";
         } else if (serviceId === 'micro-pack') {
             title.innerText = "Compra: Paquete Micro Dosis";
             desc.innerText = "Inicia tu viaje de 1 mes con el Kit completo ($1.500.000).";
         } else if (serviceId === 'terapia') {
-            title.innerText = "Reserva: Terapia HolÃ­stica";
-            desc.innerText = "SesiÃ³n personalizada de 60-90 minutos ($200.000).";
+            title.innerText = "Reserva: Terapia Holística";
+            desc.innerText = "Sesión personalizada de 60-90 minutos ($200.000).";
         } else {
             title.innerText = "Pago de Servicio";
             desc.innerText = "Proceder al pago seguro con Wompi.";
@@ -168,10 +179,10 @@ function closeServiceModal() {
 // WOMPI PAYMENT INTEGRATION
 // ===========================================
 
-// ConfiguraciÃ³n del backend
+// Configuración del backend
 const WOMPI_BACKEND_URL = 'http://localhost:3000';
 
-// CatÃ¡logo de productos (espejo del backend)
+// Catálogo de productos (espejo del backend)
 const WOMPI_PRODUCTS = {
     'cordyceps': {
         id: 'cordyceps',
@@ -180,7 +191,7 @@ const WOMPI_PRODUCTS = {
     },
     'melena-de-leon': {
         id: 'melena-de-leon',
-        name: 'Melena de LeÃ³n',
+        name: 'Melena de León',
         priceInCents: 9000000
     }
 };
@@ -228,7 +239,7 @@ document.addEventListener('DOMContentLoaded', function () {
         quantityInput.addEventListener('input', updateWompiTotal);
     }
 
-    // Manejar envÃ­o del formulario
+    // Manejar envío del formulario
     const customerForm = document.getElementById('wompi-customer-form');
     if (customerForm) {
         customerForm.addEventListener('submit', handleWompiFormSubmit);
@@ -236,7 +247,7 @@ document.addEventListener('DOMContentLoaded', function () {
 });
 
 /**
- * Maneja el envÃ­o del formulario de datos del cliente
+ * Maneja el envío del formulario de datos del cliente
  * @param {Event} e - Evento del formulario
  */
 async function handleWompiFormSubmit(e) {
@@ -262,7 +273,7 @@ async function handleWompiFormSubmit(e) {
     submitBtn.disabled = true;
 
     try {
-        // Crear sesiÃ³n de pago en el backend
+        // Crear sesión de pago en el backend
         const response = await fetch(`${WOMPI_BACKEND_URL}/api/payment/create-session`, {
             method: 'POST',
             headers: {
@@ -277,7 +288,7 @@ async function handleWompiFormSubmit(e) {
 
         if (!response.ok) {
             const error = await response.json();
-            throw new Error(error.error || 'Error creando sesiÃ³n de pago');
+            throw new Error(error.error || 'Error creando sesión de pago');
         }
 
         const sessionData = await response.json();
@@ -299,7 +310,7 @@ async function handleWompiFormSubmit(e) {
 
 /**
  * Abre el widget de checkout de Wompi
- * @param {object} sessionData - Datos de la sesiÃ³n de pago
+ * @param {object} sessionData - Datos de la sesión de pago
  */
 function openWompiWidget(sessionData) {
     const checkout = new WidgetCheckout({
@@ -325,7 +336,7 @@ function openWompiWidget(sessionData) {
         if (transaction) {
             handlePaymentResult(transaction);
         } else {
-            // Usuario cerrÃ³ el widget sin completar
+            // Usuario cerró el widget sin completar
             console.log('Pago cancelado por el usuario');
         }
     });
@@ -333,7 +344,7 @@ function openWompiWidget(sessionData) {
 
 /**
  * Maneja el resultado del pago
- * @param {object} transaction - Datos de la transacciÃ³n
+ * @param {object} transaction - Datos de la transacción
  */
 function handlePaymentResult(transaction) {
     const resultContent = document.getElementById('payment-result-content');
@@ -344,12 +355,12 @@ function handlePaymentResult(transaction) {
         case 'APPROVED':
             html = `
                 <div style="color: #28a745; font-size: 4rem; margin-bottom: 1rem;">&#10004;</div>
-                <h2 style="color: #28a745;">Â¡Pago Exitoso!</h2>
+                <h2 style="color: #28a745;">¡Pago Exitoso!</h2>
                 <p style="margin: 1rem 0;">Tu pedido ha sido procesado correctamente.</p>
                 <p><strong>Referencia:</strong> ${transaction.reference}</p>
-                <p><strong>ID TransacciÃ³n:</strong> ${transaction.id}</p>
+                <p><strong>ID Transacción:</strong> ${transaction.id}</p>
                 <p style="margin-top: 1.5rem; font-size: 0.9rem; color: #666;">
-                    RecibirÃ¡s un correo de confirmaciÃ³n con los detalles del envÃ­o.
+                    Recibirás un correo de confirmación con los detalles del envío.
                 </p>
                 <button class="btn-primary" style="margin-top: 1.5rem;" onclick="closeModal('payment-result')">Cerrar</button>
             `;
@@ -362,7 +373,7 @@ function handlePaymentResult(transaction) {
                 <p style="margin: 1rem 0;">Lo sentimos, tu pago no fue aprobado.</p>
                 <p><strong>Referencia:</strong> ${transaction.reference}</p>
                 <p style="margin-top: 1rem; font-size: 0.9rem; color: #666;">
-                    ${transaction.status_message || 'Por favor intenta con otro mÃ©todo de pago.'}
+                    ${transaction.status_message || 'Por favor intenta con otro método de pago.'}
                 </p>
                 <button class="btn-primary" style="margin-top: 1.5rem;" onclick="closeModal('payment-result')">Cerrar</button>
             `;
@@ -372,7 +383,7 @@ function handlePaymentResult(transaction) {
             html = `
                 <div style="color: #ffc107; font-size: 4rem; margin-bottom: 1rem;">&#9203;</div>
                 <h2 style="color: #856404;">Pago Pendiente</h2>
-                <p style="margin: 1rem 0;">Tu pago estÃ¡ siendo procesado.</p>
+                <p style="margin: 1rem 0;">Tu pago está siendo procesado.</p>
                 <p><strong>Referencia:</strong> ${transaction.reference}</p>
                 <p style="margin-top: 1rem; font-size: 0.9rem; color: #666;">
                     Te notificaremos cuando se confirme el pago.
@@ -435,16 +446,9 @@ function toggleAccordion(element) {
     // Auto-advance removed per user request
 })();
 
-// Team toggle
-function toggleTeam() {
-    const list = document.getElementById('team-flat-list');
-    const btn = document.getElementById('team-expand-btn');
-    const label = btn ? btn.querySelector('.team-expand-label') : null;
-    if (!list) return;
-    const isHidden = list.style.display === 'none' || list.style.display === '';
-    list.style.display = isHidden ? 'block' : 'none';
-    if (btn) btn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
-    if (label) label.textContent = isHidden ? 'Ocultar equipo' : 'Ver equipo';
-}
-
-
+// Tarjetas de servicio: toda la tarjeta lleva al detalle (el enlace interno sigue siendo el control accesible)
+document.querySelectorAll('[data-href]').forEach(card => {
+    card.addEventListener('click', (e) => {
+        if (!e.target.closest('a')) window.location.href = card.dataset.href;
+    });
+});

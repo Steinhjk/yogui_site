@@ -81,7 +81,7 @@ a {
 
 /* Footer Size Reduction */
 footer {
-    background-image: linear-gradient(rgba(13, 13, 12, 0.8), rgba(13, 13, 12, 0.9)), url('assets/images/hero_background.jpg');
+    background-image: linear-gradient(rgba(13, 13, 12, 0.8), rgba(13, 13, 12, 0.9)), url('assets/images/hero_background.webp');
     background-size: cover;
     background-position: center;
     padding: 3rem 5%;
@@ -134,10 +134,10 @@ footer {
     cursor: pointer;
 }
 
-/* Hero Section � fades seamlessly into Qui�n Soy below */
+/* Hero Section — fades seamlessly into Quién Soy below */
 .hero {
     height: 100vh;
-    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.38) 0%, rgba(13, 13, 12, 0.55) 75%, rgba(13, 13, 12, 0.82) 100%), url('assets/images/victoria_hero.png');
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.38) 0%, rgba(13, 13, 12, 0.55) 75%, rgba(13, 13, 12, 0.82) 100%), url('assets/images/victoria_hero.webp');
     background-size: cover;
     background-position: center 15%;
     background-attachment: fixed;
@@ -206,17 +206,17 @@ footer {
 
 /* Specific Section Backgrounds */
 .bg-intencion {
-    background-image: url('assets/images/shamanic_jungle_bg.png') !important;
+    background-image: url('assets/images/shamanic_jungle_bg.webp') !important;
 }
 
 .bg-caminos {
-    background-image: url('assets/images/shamanic_jungle_bg.png') !important;
+    background-image: url('assets/images/shamanic_jungle_bg.webp') !important;
 }
 
-/* Background unificado para Qui�n Soy, Voces y Equipo */
+/* Background unificado para Quién Soy, Voces y Equipo */
 .bg-unificado {
     background-color: #121212 !important;
-    /* Un gris carb�n/negro simple y s�lido */
+    /* Un gris carbón/negro simple y sólido */
     background-image: none !important;
 }
 
@@ -231,20 +231,20 @@ footer {
 
 .mystical-bg.bg-unificado::before {
     display: none;
-    /* Quitamos el overlay porque ya es un color s�lido oscuro */
+    /* Quitamos el overlay porque ya es un color sólido oscuro */
 }
 
 
 .bg-recursos {
-    background-image: url('assets/images/ethereal_energy_bg.png') !important;
+    background-image: url('assets/images/ethereal_energy_bg.webp') !important;
 }
 
 .bg-psiloyoga {
-    background-image: url('assets/images/psiloyoga_bg.png') !important;
+    background-image: url('assets/images/psiloyoga_bg.webp') !important;
 }
 
 .bg-tienda {
-    background-image: url('assets/images/sacred_herbs_bg.png') !important;
+    background-image: url('assets/images/sacred_herbs_bg.webp') !important;
 }
 
 .container {
@@ -265,7 +265,7 @@ h2 {
     text-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
 }
 
-/* About Section � let parallax image breathe, no opaque bg override */
+/* About Section — let parallax image breathe, no opaque bg override */
 .about {
     color: var(--text-main) !important;
 }
@@ -435,14 +435,14 @@ h2 {
 
 
 .split.left {
-    background-image: url('assets/images/kundalini_split.png');
+    background-image: url('assets/images/kundalini_split.webp');
     border-right: 2px solid var(--secondary-color);
     background-blend-mode: luminosity;
     background-color: #333;
 }
 
 .split.right {
-    background-image: url('assets/images/therapy_service.jpg');
+    background-image: url('assets/images/therapy_service.webp');
     background-blend-mode: luminosity;
     background-color: #333;
 }
@@ -1208,7 +1208,7 @@ footer {
 
 /* Holistic Therapy */
 .horizontal-card {
-    background: linear-gradient(to right, rgba(46, 46, 42, 0.8), rgba(20, 20, 20, 0.8)), url('assets/images/therapy_service.jpg');
+    background: linear-gradient(to right, rgba(46, 46, 42, 0.8), rgba(20, 20, 20, 0.8)), url('assets/images/therapy_service.webp');
     background-size: cover;
     background-position: center;
     border-radius: 20px;
@@ -1277,7 +1277,7 @@ footer {
 /* Shop Styles */
 .shop-hero {
     height: 60vh;
-    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('assets/images/hero_background.jpg');
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('assets/images/hero_background.webp');
     /* Reuse or change */
 }
 
@@ -1546,7 +1546,7 @@ footer {
 }
 
 footer {
-    background-image: linear-gradient(rgba(13, 13, 12, 0.8), rgba(13, 13, 12, 0.9)), url('assets/images/hero_background.jpg');
+    background-image: linear-gradient(rgba(13, 13, 12, 0.8), rgba(13, 13, 12, 0.9)), url('assets/images/hero_background.webp');
     background-size: cover;
     background-position: bottom;
     padding: 1.5rem 5%;
@@ -2132,4 +2132,421 @@ body {
     height: 100%;
     border: none;
     background-color: #fff;
+}
+/* =====================================================================
+   PULIDA VISUAL — diciembre 2026
+   Bloque añadido en la auditoría. Ver PROPUESTA_PULIDA_VISUAL.md.
+   ===================================================================== */
+
+/* 1. Variables que el CSS usaba sin estar definidas */
+:root {
+    --text-light: #f0e6d2;
+    --text-dark: #1a1a18;
+    --accent-light: #a9b193;
+    --bg-darker: #0d0d0c;
+    --gold-line: rgba(212, 175, 55, 0.2);
+    --card-bg: rgba(46, 46, 42, 0.6);
+    --radius-card: 16px;
+    --space-section: clamp(3.5rem, 8vw, 6rem);
+}
+
+/* 2. Accesibilidad básica */
+:focus-visible {
+    outline: 2px solid var(--accent-light);
+    outline-offset: 3px;
+    border-radius: 4px;
+}
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    z-index: 2000;
+    padding: 0.75rem 1.25rem;
+    background: var(--primary-color);
+    color: var(--text-dark);
+    font-weight: 600;
+}
+
+.skip-link:focus {
+    left: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* 3. Navegación */
+a.logo {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    color: var(--primary-color);
+}
+
+.nav-links a[aria-current="page"] {
+    color: #fff;
+}
+
+.nav-links a[aria-current="page"]::after {
+    width: 100%;
+}
+
+button.menu-toggle {
+    background: none;
+    border: none;
+    color: var(--primary-color);
+    font-family: inherit;
+    line-height: 1;
+    padding: 0.4rem 0.6rem;
+}
+
+/* 4. Imagen de perfil: ya no se desborda de su contenedor */
+.profile-container {
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+}
+
+.profile-img {
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 380 / 440;
+}
+
+/* 5. Héroes de páginas de servicio: títulos que no se cortan */
+.service-page-hero .hero-content,
+.bitacora-hero > div {
+    padding: 0 1.25rem;
+    max-width: 100%;
+}
+
+.service-page-hero h1 {
+    font-size: clamp(2rem, 7vw, 3.5rem) !important;
+    overflow-wrap: anywhere;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
+}
+
+.corporate-grid {
+    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)) !important;
+}
+
+.tabs {
+    flex-wrap: wrap;
+}
+
+/* 6. En móvil el fondo fijo (parallax) se desactiva: evita saltos en iOS y mejora el rendimiento */
+@media (max-width: 768px) {
+    .mystical-bg,
+    .services-triad,
+    .bitacora-hero,
+    .service-page-hero {
+        background-attachment: scroll !important;
+    }
+}
+
+/* 7. Modales: texto legible sobre fondo blanco */
+.modal-content {
+    color: #2b2b28;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.modal-content h2,
+.modal-content h3,
+.modal-content .modal-body h3,
+.modal-content .info-section h3 {
+    color: #2b2b28;
+}
+
+.modal-content .form-group label,
+.modal-content p {
+    color: #3a3a36;
+}
+
+/* 8. Servicios complementarios (Reiki, Sonoterapia, Meditación) */
+.complement-block {
+    margin-top: 3.5rem;
+    text-align: center;
+}
+
+.complement-block h2 {
+    font-size: clamp(1.4rem, 4vw, 1.9rem);
+    margin-bottom: 0.5rem;
+}
+
+.complement-block > p {
+    color: var(--text-muted);
+    font-weight: 300;
+    margin-bottom: 1.75rem;
+}
+
+.complement-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+    gap: 1.2rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.complement-card {
+    display: block;
+    padding: 1.4rem 1.2rem;
+    background: var(--card-bg);
+    border: 1px solid var(--gold-line);
+    border-radius: var(--radius-card);
+    backdrop-filter: blur(10px);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.complement-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent-color);
+}
+
+.complement-card h3 {
+    font-size: 1.35rem;
+    margin-bottom: 0.35rem;
+}
+
+.complement-card span {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    font-weight: 300;
+}
+
+.service-content .lead-title {
+    font-size: clamp(1.6rem, 5vw, 2.2rem);
+    margin-bottom: 1.5rem;
+}
+
+.service-content .back-link {
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent-light);
+    border-bottom: 1px solid transparent;
+}
+
+.service-content .back-link:hover {
+    border-bottom-color: var(--accent-light);
+}
+
+/* 9. EQUIPO — rediseño con el lenguaje de las tarjetas de servicio */
+.team-section {
+    padding: var(--space-section) 10%;
+}
+
+.team-section h2 {
+    margin-bottom: 0.75rem;
+}
+
+.team-section .section-desc {
+    text-align: center;
+    font-size: 1.05rem;
+    margin-bottom: 3rem;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
+    gap: 1.5rem;
+    max-width: 1000px;
+    margin: 0 auto;
+    list-style: none;
+}
+
+.team-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 2.25rem 1.6rem 2rem;
+    background: var(--card-bg);
+    border: 1px solid var(--gold-line);
+    border-radius: var(--radius-card);
+    backdrop-filter: blur(10px);
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent-color);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.team-avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid #050505;
+    box-shadow: 0 0 0 3px var(--accent-light);
+    background: radial-gradient(circle at 30% 25%, #3a3d31, #141412 75%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    margin-bottom: 1.4rem;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.4rem;
+    letter-spacing: 0.06em;
+    color: var(--primary-color);
+}
+
+.team-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 8%;
+}
+
+.team-card h3 {
+    font-size: 1.5rem;
+    line-height: 1.2;
+    margin-bottom: 0.4rem;
+}
+
+.team-card .team-role {
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent-light);
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    width: 100%;
+}
+
+.team-card .team-bio {
+    font-size: 0.95rem;
+    font-weight: 300;
+    line-height: 1.7;
+    color: #cfcabb;
+}
+
+/* Tarjeta marcador: contenido real pendiente (ver PROPUESTA_PULIDA_VISUAL.md, sección E) */
+.team-card.is-pending {
+    background: transparent;
+    border-style: dashed;
+    border-color: rgba(169, 177, 147, 0.35);
+}
+
+.team-card.is-pending .team-avatar {
+    box-shadow: 0 0 0 3px rgba(169, 177, 147, 0.35);
+    color: var(--accent-light);
+}
+
+.team-card.is-pending .team-bio {
+    font-style: italic;
+    color: var(--text-muted);
+}
+
+.team-cta {
+    text-align: center;
+    margin-top: 2.5rem;
+    color: var(--text-muted);
+    font-weight: 300;
+}
+
+/* 10. Bitácora: marcador de foto pendiente */
+.img-placeholder {
+    position: relative;
+}
+
+.img-placeholder::after {
+    content: 'Foto pendiente';
+    position: absolute;
+    right: 0.75rem;
+    bottom: 0.6rem;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.65rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: rgba(240, 230, 210, 0.55);
+}
+
+/* 11. Pie de página unificado */
+footer .footer-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 1.5rem;
+    list-style: none;
+    margin-bottom: 1.25rem;
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+footer .footer-nav a {
+    color: var(--text-main);
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.2s ease;
+}
+
+footer .footer-nav a:hover {
+    border-bottom-color: var(--accent-light);
+}
+
+footer .footer-note {
+    max-width: 640px;
+    margin: 0 auto 1rem;
+    font-size: 0.78rem;
+    letter-spacing: 0;
+    line-height: 1.6;
+    color: #c9c4b6;
+}
+
+footer .footer-copy {
+    font-size: 0.8rem;
+}
+
+h1.page-title {
+    font-size: clamp(1.8rem, 6vw, 2.5rem);
+    margin-bottom: 3rem;
+    text-align: center;
+}
+
+/* El pie queda abajo aunque la página sea corta (antes era un <style> dentro de index.html) */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.package-card[data-href] .wompi-btn {
+    display: inline-flex;
+    width: 100%;
+}
+
+/* Páginas de servicio: el contenedor no puede crecer más que la pantalla */
+.service-content > .container {
+    width: 100%;
+    min-width: 0;
+}
+
+@media (max-width: 768px) {
+    .service-content {
+        padding-left: 6% !important;
+        padding-right: 6% !important;
+    }
+
+    .service-content .science-box {
+        padding: 1.5rem !important;
+    }
+
+    .corporate-card {
+        padding: 1.75rem !important;
+    }
+}
+
+/* Los modales quedan por encima de la barra de navegación fija */
+.modal {
+    z-index: 1500;
 }

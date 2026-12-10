@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "yogui-site",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["--yes", "http-server", "yogui_site", "-p", "8090", "-c-1"],
+      "port": 8090
+    }
+  ]
+}
