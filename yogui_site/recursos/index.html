@@ -22,142 +22,6 @@
         href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Montserrat:wght@300;400;500;600&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="../styles.css">
-    <style>
-        /* Rock header topper */
-        .recursos-hero {
-            height: 50vh;
-            /* Increased presence */
-            background-image: linear-gradient(rgba(13, 13, 12, 0.3), rgba(13, 13, 12, 0.8)), url('../assets/images/hero_background.webp');
-            background-size: cover;
-            background-position: center 20%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-        }
-
-        .recursos-hero h1 {
-            font-size: 3rem;
-            color: var(--primary-color);
-            font-family: 'Cormorant Garamond', serif;
-        }
-
-        .resources {
-            background-color: #1a1a18 !important;
-            padding: 4rem 10%;
-        }
-
-        .resources h2 {
-            color: var(--primary-color);
-            font-family: 'Cormorant Garamond', serif;
-        }
-
-        .tab-link {
-            background-color: rgba(255, 255, 255, 0.05);
-            color: var(--text-main);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-
-        .tab-link.active,
-        .tab-link:hover {
-            background-color: var(--accent-color);
-            color: #fff;
-            border-color: var(--accent-color);
-        }
-
-        .resource-card {
-            background: rgba(255, 255, 255, 0.03);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            border-radius: 12px;
-            padding: 1.5rem;
-        }
-
-        .resource-card h3 {
-            color: var(--primary-color);
-            font-family: 'Cormorant Garamond', serif;
-            font-weight: 600;
-            font-size: 1.4rem;
-            margin-top: 1rem;
-        }
-
-        .btn-small {
-            background-color: var(--accent-color);
-            color: #fff;
-        }
-
-        .note,
-        .note a {
-            color: var(--text-muted);
-        }
-
-        .note a:hover {
-            color: var(--primary-color);
-        }
-    </style>
-    <style>
-        /* PDF Viewer Modal */
-        .pdf-modal {
-            display: none;
-            position: fixed;
-            z-index: 1000;
-            left: 0;
-            top: 0;
-            width: 100%;
-            height: 100%;
-            background-color: rgba(0, 0, 0, 0.9);
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .pdf-modal-content {
-            background-color: #1a1a18;
-            width: 90%;
-            height: 90%;
-            max-width: 1200px;
-            border-radius: 8px;
-            position: relative;
-            display: flex;
-            flex-direction: column;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
-        }
-
-        .pdf-header {
-            padding: 1rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-        }
-
-        .pdf-header h3 {
-            margin: 0;
-            color: var(--primary-color);
-            font-family: 'Cormorant Garamond', serif;
-        }
-
-        .close-btn {
-            color: #fff;
-            font-size: 2rem;
-            cursor: pointer;
-            background: none;
-            border: none;
-            padding: 0 1rem;
-            transition: color 0.3s;
-        }
-
-        .close-btn:hover {
-            color: var(--accent-color);
-        }
-
-        #pdf-frame {
-            width: 100%;
-            height: 100%;
-            border: none;
-            border-radius: 0 0 8px 8px;
-            background-color: #fff;
-        }
-    </style>
 </head>
 
 <body>
@@ -200,342 +64,197 @@
         <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">☰</button>
     </nav>
 
-    <header id="contenido" class="recursos-hero">
+    <header id="contenido" class="page-hero page-hero--recursos">
         <h1>Recursos para el Camino</h1>
     </header>
 
-    <section id="recursos" class="section resources">
+    <section id="recursos" class="section">
         <div class="container">
-            <div class="tabs">
-                <button class="tab-link active" onclick="openTab(event, 'Videos')">Videos</button>
-                <button class="tab-link" onclick="openTab(event, 'Libros')">Libros</button>
-                <button class="tab-link" onclick="openTab(event, 'Audios')">Meditaciones</button>
+            <div class="chip-row">
+                <button class="chip tab-link active" type="button" aria-pressed="true" onclick="openTab(event, 'Videos')">Videos</button>
+                <button class="chip tab-link" type="button" aria-pressed="false" onclick="openTab(event, 'Libros')">Libros</button>
+                <button class="chip tab-link" type="button" aria-pressed="false" onclick="openTab(event, 'Audios')">Meditaciones</button>
             </div>
 
             <div id="Videos" class="tab-content active">
-                <div
-                    style="text-align: center; margin-bottom: 2rem; max-width: 700px; margin-left: auto; margin-right: auto;">
-                    <p style="color: var(--text-muted); font-size: 0.95rem; font-style: italic;">Aclaración: Los videos
-                        aquí reunidos son de acceso público, creados y alojados por otros maestros y canales. Nuestro
-                        deseo es simplemente facilitar un espacio donde esta bella obra pueda resonar libremente en ti.
-                    </p>
-                </div>
+                <p class="note tab-intro">Aclaración: Los videos aquí reunidos son de acceso público, creados y alojados por otros maestros y canales. Nuestro deseo es simplemente facilitar un espacio donde esta bella obra pueda resonar libremente en ti.</p>
 
-                <style>
-                    .video-section-title {
-                        color: var(--primary-color);
-                        font-family: 'Cormorant Garamond', serif;
-                        font-size: 2rem;
-                        text-align: center;
-                        margin: 3rem 0 1.5rem 0;
-                        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-                        padding-bottom: 1rem;
-                    }
-                    .video-desc {
-                        color: #d0d0d0;
-                        font-size: 0.9rem;
-                        margin-top: 0.5rem;
-                        line-height: 1.4;
-                    }
-                </style>
-
-                <h2 class="video-section-title">Prácticas Guiadas</h2>
-                <div class="resource-grid">
-                    <div class="resource-card video-card">
-                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/A8VcIVUPQLI"
-                            title="Kundalini Yoga" frameborder="0"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen></iframe>
+                <h2 class="subsection-title">Prácticas Guiadas</h2>
+                <div class="grid grid--lg">
+                    <div class="card card--resource">
+                        <button class="video-facade" type="button" data-yt="A8VcIVUPQLI" data-title="Kundalini Yoga" aria-label="Reproducir video: Kundalini Yoga">
+                            <img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/A8VcIVUPQLI/hqdefault.jpg" alt="" width="480" height="360">
+                        </button>
                         <h3>Kundalini yoga: Sana el cuerpo</h3>
-                        <p class="video-desc">Práctica guiada para sanar el cuerpo físico y potenciar tu campo energético mediante técnicas de respiración y movimiento.</p>
+                        <p>Práctica guiada para sanar el cuerpo físico y potenciar tu campo energético mediante técnicas de respiración y movimiento.</p>
                     </div>
-                    <div class="resource-card video-card">
-                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/ZSsb7ZVKRxI"
-                            title="Kundalini Sahiba Kriya" frameborder="0"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen></iframe>
+                    <div class="card card--resource">
+                        <button class="video-facade" type="button" data-yt="ZSsb7ZVKRxI" data-title="Kundalini Sahiba Kriya" aria-label="Reproducir video: Kundalini Sahiba Kriya">
+                            <img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/ZSsb7ZVKRxI/hqdefault.jpg" alt="" width="480" height="360">
+                        </button>
                         <h3>Kundalini Yoga: Sahiba Kriya</h3>
-                        <p class="video-desc">Una poderosa kriya diseñada para equilibrar tu mente y sistema nervioso, ayudándote a alcanzar un estado de maestría interna.</p>
+                        <p>Una poderosa kriya diseñada para equilibrar tu mente y sistema nervioso, ayudándote a alcanzar un estado de maestría interna.</p>
                     </div>
-                    <div class="resource-card video-card">
-                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/5d3mbHNRgxY"
-                            title="Kundalini Video Completo" frameborder="0"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen></iframe>
+                    <div class="card card--resource">
+                        <button class="video-facade" type="button" data-yt="5d3mbHNRgxY" data-title="Kundalini Video Completo" aria-label="Reproducir video: Kundalini Video Completo">
+                            <img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/5d3mbHNRgxY/hqdefault.jpg" alt="" width="480" height="360">
+                        </button>
                         <h3>Kundalini Yoga en Español</h3>
-                        <p class="video-desc">Clase completa de Kundalini Yoga enfocada en despertar la consciencia y desbloquear la energía estancada en los chakras.</p>
+                        <p>Clase completa de Kundalini Yoga enfocada en despertar la consciencia y desbloquear la energía estancada en los chakras.</p>
                     </div>
-                    <div class="resource-card video-card">
-                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/wYTBd01437M?start=189"
-                            title="Meditación Guiada" frameborder="0"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen></iframe>
+                    <div class="card card--resource">
+                        <button class="video-facade" type="button" data-yt="wYTBd01437M" data-start="189" data-title="Meditación Guiada" aria-label="Reproducir video: Meditación Guiada">
+                            <img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/wYTBd01437M/hqdefault.jpg" alt="" width="480" height="360">
+                        </button>
                         <h3>Meditación Profunda</h3>
-                        <p class="video-desc">Sesión inmersiva de meditación para calmar las perturbaciones de la mente y conectar con tu núcleo de paz interior.</p>
+                        <p>Sesión inmersiva de meditación para calmar las perturbaciones de la mente y conectar con tu núcleo de paz interior.</p>
                     </div>
-                    <div class="resource-card video-card">
-                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/QuSgCHyTJzE?start=6"
-                            title="Despertar y Medicina Sagrada" frameborder="0"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen></iframe>
+                    <div class="card card--resource">
+                        <button class="video-facade" type="button" data-yt="QuSgCHyTJzE" data-start="6" data-title="Despertar y Medicina Sagrada" aria-label="Reproducir video: Despertar y Medicina Sagrada">
+                            <img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/QuSgCHyTJzE/hqdefault.jpg" alt="" width="480" height="360">
+                        </button>
                         <h3>El llamado de la medicina</h3>
-                        <p class="video-desc">Una profunda reflexión sobre el uso respetuoso de las medicinas sagradas en los procesos de despertar y consciencia.</p>
+                        <p>Una profunda reflexión sobre el uso respetuoso de las medicinas sagradas en los procesos de despertar y consciencia.</p>
                     </div>
                 </div>
 
-                <h2 class="video-section-title">Documentales y Sabiduría</h2>
-                <div class="resource-grid">
-                    <div class="resource-card video-card">
-                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/B8SeNk6c7QQ?start=4"
-                            title="Ram Dass" frameborder="0"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen></iframe>
+                <h2 class="subsection-title">Documentales y Sabiduría</h2>
+                <div class="grid grid--lg">
+                    <div class="card card--resource">
+                        <button class="video-facade" type="button" data-yt="B8SeNk6c7QQ" data-start="4" data-title="Ram Dass" aria-label="Reproducir video: Ram Dass">
+                            <img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/B8SeNk6c7QQ/hqdefault.jpg" alt="" width="480" height="360">
+                        </button>
                         <h3>Ram Dass - Despertar Espiritual</h3>
-                        <p class="video-desc">Profundas reflexiones de Ram Dass sobre el viaje de la consciencia, el ego y el descubrimiento de la verdadera identidad.</p>
+                        <p>Profundas reflexiones de Ram Dass sobre el viaje de la consciencia, el ego y el descubrimiento de la verdadera identidad.</p>
                     </div>
-                    <div class="resource-card video-card">
-                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/hVYv9ktilQw?start=1"
-                            title="Sri Ramana Maharshi" frameborder="0"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen></iframe>
+                    <div class="card card--resource">
+                        <button class="video-facade" type="button" data-yt="hVYv9ktilQw" data-start="1" data-title="Sri Ramana Maharshi" aria-label="Reproducir video: Sri Ramana Maharshi">
+                            <img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/hVYv9ktilQw/hqdefault.jpg" alt="" width="480" height="360">
+                        </button>
                         <h3>Sri Ramana Maharshi - Jnani</h3>
-                        <p class="video-desc">Documental sobre la vida y enseñanza (Autoindagación) del gran sabio de Arunachala, Sri Ramana Maharshi.</p>
+                        <p>Documental sobre la vida y enseñanza (Autoindagación) del gran sabio de Arunachala, Sri Ramana Maharshi.</p>
                     </div>
-                    <div class="resource-card video-card">
-                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/bY8rZ-BG5D8"
-                            title="Curandera" frameborder="0"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen></iframe>
+                    <div class="card card--resource">
+                        <button class="video-facade" type="button" data-yt="bY8rZ-BG5D8" data-title="Curandera" aria-label="Reproducir video: Curandera">
+                            <img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/bY8rZ-BG5D8/hqdefault.jpg" alt="" width="480" height="360">
+                        </button>
                         <h3>Curandera - Espíritu de la Tierra</h3>
-                        <p class="video-desc">Documental que explora la sabiduría ancestral y la conexión sanadora con el espíritu de la Madre Tierra.</p>
+                        <p>Documental que explora la sabiduría ancestral y la conexión sanadora con el espíritu de la Madre Tierra.</p>
                     </div>
-                    <div class="resource-card video-card">
-                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/_b6cmnpII9U"
-                            title="Hongos Mágicos" frameborder="0"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen></iframe>
+                    <div class="card card--resource">
+                        <button class="video-facade" type="button" data-yt="_b6cmnpII9U" data-title="Hongos Mágicos" aria-label="Reproducir video: Hongos Mágicos">
+                            <img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/_b6cmnpII9U/hqdefault.jpg" alt="" width="480" height="360">
+                        </button>
                         <h3>Hongos Mágicos: Ciencia y Terapia</h3>
-                        <p class="video-desc">Análisis científico sobre el resurgimiento de la terapia psicodélica y su impacto en el tratamiento de traumas y depresión.</p>
+                        <p>Análisis científico sobre el resurgimiento de la terapia psicodélica y su impacto en el tratamiento de traumas y depresión.</p>
                     </div>
-                    <div class="resource-card video-card">
-                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/6iY2OL-bAtM"
-                            title="Psilocybe Ciencia Mística" frameborder="0"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen></iframe>
+                    <div class="card card--resource">
+                        <button class="video-facade" type="button" data-yt="6iY2OL-bAtM" data-title="Psilocybe Ciencia Mística" aria-label="Reproducir video: Psilocybe Ciencia Mística">
+                            <img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/6iY2OL-bAtM/hqdefault.jpg" alt="" width="480" height="360">
+                        </button>
                         <h3>Psilocybe: La Ciencia de la Mística</h3>
-                        <p class="video-desc">Una mirada fascinante a la intersección entre la ciencia de los enteógenos y la experiencia mística directa del ser.</p>
+                        <p>Una mirada fascinante a la intersección entre la ciencia de los enteógenos y la experiencia mística directa del ser.</p>
                     </div>
                 </div>
             </div>
 
             <div id="Libros" class="tab-content">
-                <div
-                    style="text-align: center; margin-bottom: 3rem; max-width: 600px; margin-left: auto; margin-right: auto;">
-                    <p style="color: var(--text-muted); font-size: 1.1rem; font-style: italic;">Todos estos libros son
-                        de acceso <strong>gratuito</strong> y pueden leerse directamente en esta página sin necesidad de
-                        descargas.</p>
-                </div>
-                <div class="book-list-container" style="max-width: 800px; margin: 0 auto;">
-                    <style>
-                        .book-list-item {
-                            display: flex;
-                            justify-content: space-between;
-                            align-items: center;
-                            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-                            padding: 1.5rem 0;
-                            gap: 2rem;
-                            flex-wrap: wrap;
-                            transition: background-color 0.3s ease, transform 0.3s ease;
-                        }
+                <p class="note tab-intro">Todos estos libros son de acceso <strong>gratuito</strong> y pueden leerse directamente en esta página sin necesidad de descargas.</p>
+                <ul class="book-list">
 
-                        .book-list-item:hover {
-                            background-color: rgba(255, 255, 255, 0.02);
-                        }
-
-                        .book-list-info {
-                            flex: 1;
-                            min-width: 250px;
-                        }
-
-                        .book-list-info h4 {
-                            margin: 0 0 0.5rem 0;
-                            color: var(--accent-light);
-                            font-size: 1.25rem;
-                            font-weight: 500;
-                            letter-spacing: 0.5px;
-                        }
-
-                        .book-list-info p {
-                            margin: 0;
-                            color: #d0d0d0;
-                            font-size: 0.95rem;
-                            line-height: 1.5;
-                        }
-
-                        .book-list-action {
-                            flex-shrink: 0;
-                        }
-
-                        .book-list-btn {
-                            display: inline-flex;
-                            align-items: center;
-                            justify-content: center;
-                            padding: 0.6rem 1.8rem;
-                            border-radius: 30px;
-                            border: 1px solid var(--accent-light);
-                            color: var(--accent-light);
-                            background: transparent;
-                            font-size: 0.95rem;
-                            font-weight: 500;
-                            text-decoration: none;
-                            cursor: pointer;
-                            transition: all 0.3s ease;
-                        }
-
-                        .book-list-btn:hover {
-                            background: var(--accent-light);
-                            color: #1a1a1a;
-                            transform: translateY(-2px);
-                            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.2);
-                        }
-                    </style>
-
-                    <div class="book-list-item">
-                        <div class="book-list-info">
-                            <h4>El Poder del Ahora - Eckhart Tolle</h4>
+                    <li class="book-item">
+                        <div>
+                            <h3>El Poder del Ahora - Eckhart Tolle</h3>
                             <p>Guía hacia la iluminación espiritual liberándonos de la mente egoica.</p>
                         </div>
-                        <div class="book-list-action">
-                            <button onclick="openBook('../assets/books/Tolle-Eckhart-El-Poder-del-Ahora.pdf', 'El Poder del Ahora')"
-                                class="book-list-btn">Leer</button>
-                        </div>
-                    </div>
+                        <button type="button" onclick="openBook('../assets/books/Tolle-Eckhart-El-Poder-del-Ahora.pdf', 'El Poder del Ahora')" class="btn btn--secondary btn--sm">Leer</button>
+                    </li>
 
-                    <div class="book-list-item">
-                        <div class="book-list-info">
-                            <h4>Autobiografía de un Yogui - Paramahansa Yogananda</h4>
+                    <li class="book-item">
+                        <div>
+                            <h3>Autobiografía de un Yogui - Paramahansa Yogananda</h3>
                             <p>Relato clásico sobre el viaje espiritual y los milagros de los Himalayas.</p>
                         </div>
-                        <div class="book-list-action">
-                            <button
-                                onclick="openBook('../assets/books/Autobiografía-de-un-yogi.pdf', 'Autobiografía de un Yogui')"
-                                class="book-list-btn">Leer</button>
-                        </div>
-                    </div>
+                        <button type="button" onclick="openBook('../assets/books/Autobiografía-de-un-yogi.pdf', 'Autobiografía de un Yogui')" class="btn btn--secondary btn--sm">Leer</button>
+                    </li>
 
-                    <div class="book-list-item">
-                        <div class="book-list-info">
-                            <h4>Psilocibes: The Mushrooms - Paul Stamets</h4>
+                    <li class="book-item">
+                        <div>
+                            <h3>Psilocibes: The Mushrooms - Paul Stamets</h3>
                             <p>Revela el inmenso poder neurogénico y sanador oculto en la naturaleza.</p>
                         </div>
-                        <div class="book-list-action">
-                            <button onclick="openBook('../assets/books/Psilocibes-themushrooms-.pdf', 'Psilocibes: The Mushrooms')"
-                                class="book-list-btn">Leer</button>
-                        </div>
-                    </div>
+                        <button type="button" onclick="openBook('../assets/books/Psilocibes-themushrooms-.pdf', 'Psilocibes: The Mushrooms')" class="btn btn--secondary btn--sm">Leer</button>
+                    </li>
 
-                    <div class="book-list-item">
-                        <div class="book-list-info">
-                            <h4>Un Curso de Milagros</h4>
-                            <p>Sistema de pensamiento espiritual centrado en la curación mediante el perdón absoluto.
-                            </p>
+                    <li class="book-item">
+                        <div>
+                            <h3>Un Curso de Milagros</h3>
+                            <p>Sistema de pensamiento espiritual centrado en la curación mediante el perdón absoluto.</p>
                         </div>
-                        <div class="book-list-action">
-                            <button
-                                onclick="openBook('../assets/books/ucdm-2016-10-14.pdf', 'Un Curso de Milagros')"
-                                class="book-list-btn">Leer</button>
-                        </div>
-                    </div>
+                        <button type="button" onclick="openBook('../assets/books/ucdm-2016-10-14.pdf', 'Un Curso de Milagros')" class="btn btn--secondary btn--sm">Leer</button>
+                    </li>
 
-                    <div class="book-list-item">
-                        <div class="book-list-info">
-                            <h4>Bhagavad Gita</h4>
+                    <li class="book-item">
+                        <div>
+                            <h3>Bhagavad Gita</h3>
                             <p>Diálogo épico que destila la esencia del yoga, el dharma y la trascendencia del alma.</p>
                         </div>
-                        <div class="book-list-action">
-                            <button onclick="openBook('../assets/books/BhagavadGita.pdf', 'Bhagavad Gita')"
-                                class="book-list-btn">Leer</button>
-                        </div>
-                    </div>
+                        <button type="button" onclick="openBook('../assets/books/BhagavadGita.pdf', 'Bhagavad Gita')" class="btn btn--secondary btn--sm">Leer</button>
+                    </li>
 
-                    <div class="book-list-item">
-                        <div class="book-list-info">
-                            <h4>Guía del Estilo de Vida del Bodhisattva - Shantideva</h4>
+                    <li class="book-item">
+                        <div>
+                            <h3>Guía del Estilo de Vida del Bodhisattva - Shantideva</h3>
                             <p>Instrucciones poéticas para cultivar la mente compasiva del despertar (Bodhicitta).</p>
                         </div>
-                        <div class="book-list-action">
-                            <button
-                                onclick="openBook('../assets/books/Shantideva_Guia_de_los_Bodhisattvas.pdf', 'Guía del Estilo de Vida del Bodhisattva')"
-                                class="book-list-btn">Leer</button>
-                        </div>
-                    </div>
+                        <button type="button" onclick="openBook('../assets/books/Shantideva_Guia_de_los_Bodhisattvas.pdf', 'Guía del Estilo de Vida del Bodhisattva')" class="btn btn--secondary btn--sm">Leer</button>
+                    </li>
 
-                    <div class="book-list-item">
-                        <div class="book-list-info">
-                            <h4>El Hombre en busca de Sentido - Viktor Frankl</h4>
+                    <li class="book-item">
+                        <div>
+                            <h3>El Hombre en busca de Sentido - Viktor Frankl</h3>
                             <p>Experiencia profunda en los campos de concentración que da origen a la logoterapia.</p>
                         </div>
-                        <div class="book-list-action">
-                            <button
-                                onclick="openBook('../assets/books/Frankl-Viktor-El-hombre-en-busca-de-sentido.pdf', 'El Hombre en busca de Sentido')"
-                                class="book-list-btn">Leer</button>
-                        </div>
-                    </div>
+                        <button type="button" onclick="openBook('../assets/books/Frankl-Viktor-El-hombre-en-busca-de-sentido.pdf', 'El Hombre en busca de Sentido')" class="btn btn--secondary btn--sm">Leer</button>
+                    </li>
 
-                    <div class="book-list-item">
-                        <div class="book-list-info">
-                            <h4>Udana: Palabras del Buda</h4>
-                            <p>Una de las colecciones más antiguas de literatura budista con inspiradoras reflexiones.
-                            </p>
+                    <li class="book-item">
+                        <div>
+                            <h3>Udana: Palabras del Buda</h3>
+                            <p>Una de las colecciones más antiguas de literatura budista con inspiradoras reflexiones.</p>
                         </div>
-                        <div class="book-list-action">
-                            <button
-                                onclick="openBook('../assets/books/Udana_Palabras_del_Buda.pdf', 'Udana: Palabras del Buda')"
-                                class="book-list-btn">Leer</button>
-                        </div>
-                    </div>
+                        <button type="button" onclick="openBook('../assets/books/Udana_Palabras_del_Buda.pdf', 'Udana: Palabras del Buda')" class="btn btn--secondary btn--sm">Leer</button>
+                    </li>
 
-                    <div class="book-list-item" style="border-bottom: none;">
-                        <div class="book-list-info">
-                            <h4>Biblioteca Externa (Theravada)</h4>
-                            <p>Explora grandes colecciones clásicas de sabiduría Theravada directas en su sitio oficial.
-                            </p>
+                    <li class="book-item">
+                        <div>
+                            <h3>Biblioteca Externa (Theravada)</h3>
+                            <p>Explora grandes colecciones clásicas de sabiduría Theravada directas en su sitio oficial.</p>
                         </div>
-                        <div class="book-list-action">
-                            <a href="https://www.bosquetheravada.org/" target="_blank" rel="noopener noreferrer" class="book-list-btn">Visitar
-                                Sitio</a>
-                        </div>
-                    </div>
-                </div>
+                        <a href="https://www.bosquetheravada.org/" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm">Visitar Sitio</a>
+                    </li>
+                </ul>
             </div>
 
             <div id="Audios" class="tab-content">
-                <div
-                    style="text-align: center; margin-bottom: 2rem; max-width: 700px; margin-left: auto; margin-right: auto;">
-                    <p style="color: var(--text-muted); font-size: 0.95rem; font-style: italic;">Aclaración: Las
-                        meditaciones y audios aquí reunidos son de acceso público, creados y alojados por otros maestros
-                        y canales. Nuestro deseo es simplemente facilitar un espacio donde esta bella obra pueda resonar
-                        libremente en ti.</p>
-                </div>
-                <div class="resource-grid">
-                    <div class="resource-card video-card">
-                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/UHdf6l9cv2I"
-                            title="Meditación Mindfulness" frameborder="0"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen></iframe>
+                <p class="note tab-intro">Aclaración: Las meditaciones y audios aquí reunidos son de acceso público, creados y alojados por otros maestros y canales. Nuestro deseo es simplemente facilitar un espacio donde esta bella obra pueda resonar libremente en ti.</p>
+                <div class="grid grid--lg">
+                    <div class="card card--resource">
+                        <button class="video-facade" type="button" data-yt="UHdf6l9cv2I" data-title="Meditación Mindfulness" aria-label="Reproducir video: Meditación Mindfulness">
+                            <img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/UHdf6l9cv2I/hqdefault.jpg" alt="" width="480" height="360">
+                        </button>
                         <h3>Meditación Mindfulness</h3>
                     </div>
-                    <div class="resource-card video-card">
-                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/wZcLt8btJGg"
-                            title="Yoga para Principiantes" frameborder="0"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen></iframe>
+                    <div class="card card--resource">
+                        <button class="video-facade" type="button" data-yt="wZcLt8btJGg" data-title="Yoga para Principiantes" aria-label="Reproducir video: Yoga para Principiantes">
+                            <img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/wZcLt8btJGg/hqdefault.jpg" alt="" width="480" height="360">
+                        </button>
                         <h3>Día 1 de reto de 20 días para aprender a meditar</h3>
                     </div>
-                    <div class="resource-card audio-card">
-                        <div class="icon">🎧</div>
+                    <div class="card card--resource">
+                        <div class="resource-icon" aria-hidden="true">🎧</div>
                         <h3>Meditación Shamatha</h3>
-                        <audio controls class="audio-player">
+                        <audio controls>
                             <source
                                 src="https://lwfiles.mycourse.app/paramita-public/publicFiles/1-Meditacion%20Shamatha.mp3"
                                 type="audio/mpeg">
@@ -544,11 +263,10 @@
                         <p class="note">Visita <a href="https://paramita.org" target="_blank" rel="noopener noreferrer">paramita.org</a> para más
                             contenido.</p>
                     </div>
-                    <div class="resource-card audio-card">
-                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/JrywDAGY50E"
-                            title="Rodrigo Restrepo" frameborder="0"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen></iframe>
+                    <div class="card card--resource">
+                        <button class="video-facade" type="button" data-yt="JrywDAGY50E" data-title="Rodrigo Restrepo" aria-label="Reproducir video: Rodrigo Restrepo">
+                            <img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/JrywDAGY50E/hqdefault.jpg" alt="" width="480" height="360">
+                        </button>
                         <h3>Rodrigo Restrepo Ángel</h3>
                         <p class="note">De Rodrigo Restrepo Ángel. Visita su <a
                                 href="https://www.youtube.com/@rodrigorestrepoangel-happy3849" target="_blank" rel="noopener noreferrer">canal
@@ -596,42 +314,13 @@
         <div class="pdf-modal-content">
             <div class="pdf-header">
                 <h3 id="pdfTitle">Lectura</h3>
-                <button class="close-btn" onclick="closeBook()">&times;</button>
+                <button class="close" type="button" aria-label="Cerrar" onclick="closeBook()">&times;</button>
             </div>
-            <iframe id="pdf-frame" src="" type="application/pdf"></iframe>
+            <iframe id="pdf-frame" src="" title="Lector de libros"></iframe>
         </div>
     </div>
 
     <script src="../script.js"></script>
-    <script>
-        function openBook(url, title) {
-            const modal = document.getElementById('pdfModal');
-            const frame = document.getElementById('pdf-frame');
-            const titleElem = document.getElementById('pdfTitle');
-
-            frame.src = url;
-            titleElem.textContent = title;
-            modal.style.display = 'flex';
-            document.body.style.overflow = 'hidden'; // Prevent scrolling background
-        }
-
-        function closeBook() {
-            const modal = document.getElementById('pdfModal');
-            const frame = document.getElementById('pdf-frame');
-
-            modal.style.display = 'none';
-            frame.src = ''; // Stop loading
-            document.body.style.overflow = 'auto'; // Restore scrolling
-        }
-
-        // Close modal if clicking outside content
-        window.onclick = function (event) {
-            const modal = document.getElementById('pdfModal');
-            if (event.target == modal) {
-                closeBook();
-            }
-        }
-    </script>
 </body>
 
 </html>

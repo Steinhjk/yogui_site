@@ -70,17 +70,19 @@
     <!-- Hero Section -->
     <span id="contenido"></span>
     <header id="inicio" class="hero">
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
+        <div>
             <h1>Victoria Merling</h1>
             <p>Yoga, Sanación y Medicina Ancestral</p>
+            <div class="hero-actions">
+                <a class="btn btn--primary" href="servicios/index.html">Ver servicios</a>
+                <a class="btn btn--secondary" href="https://wa.me/573025611010?text=Conecta%20conmigo%20directamente:" target="_blank" rel="noopener noreferrer"><svg class="icon-wa" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" /></svg>Escríbeme</a>
+            </div>
         </div>
     </header>
 
-    <section id="intencion" class="section intention mystical-bg bg-intencion">
+    <section id="intencion" class="section section--image bg-jungle intention">
         <div class="container">
-            <h2 class="white-text">INTENCIÓN</h2>
-            <div class="intention-content">
+            <h2 class="section-title">Intención</h2>
                 <p>
                     He creado este rincón para acompañarte a reconectar con lo que siempre ha estado ahí: tu esencia.
                     Entiendo este sendero como un servicio para que, juntos, recuperemos la presencia que el mundo
@@ -90,151 +92,82 @@
                     el silencio de la meditación, la frecuencia del sonido y el susurro de las plantas maestras—.
                     Bienvenidx a una comunidad que busca vivir con menos peso y más alma.
                 </p>
-            </div>
         </div>
     </section>
 
-    <!-- Section: Servicios Principales (Triad) -->
-    <section id="medicina-ancestral" class="section services-triad mystical-bg bg-caminos">
+    <!-- Servicios -->
+    <section id="medicina-ancestral" class="section section--image section--ruled bg-jungle">
         <div class="container">
-            <h2 class="white-text">Caminos de Sanación</h2>
-
-            <div class="triad-grid">
-
-                <!-- 1. Sesión hongos -->
-                <div class="package-card micro-card" data-href="servicios/psilocibina.html">
-                    <div class="package-header">
-                        <div class="service-logo">
-                            <img loading="lazy" decoding="async" src="assets/images/mushroom_icon_v2.webp" alt="Ícono de hongo">
-                        </div>
-                        <h3>Sesión con<br><span>Psilocibina</span></h3>
-                        <p class="service-info-text">Información de sesiones con hongos y sus beneficios.</p>
+            <h2 class="section-title">Caminos de Sanación</h2>
+            <div class="grid grid--3">
+                <article class="card card--service" data-href="servicios/psilocibina.html">
+                    <div class="card__icon">
+                        <img loading="lazy" decoding="async" src="assets/images/mushroom_icon_v2.webp" alt="Ícono de hongo" width="90" height="90">
                     </div>
-                    <div class="package-footer">
-                        <a class="btn-outline wompi-btn" href="servicios/psilocibina.html">Ver más
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round" class="feather feather-arrow-right">
-                                <line x1="5" y1="12" x2="19" y2="12"></line>
-                                <polyline points="12 5 19 12 12 19"></polyline>
-                            </svg>
-                        </a>
+                    <h3>Sesión con Psilocibina</h3>
+                    <p>Información de sesiones con hongos y sus beneficios.</p>
+                    <div class="card__footer">
+                        <a class="btn btn--secondary btn--block" href="servicios/psilocibina.html">Ver más <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
                     </div>
-                </div>
-
-                <div class="package-card micro-card" data-href="servicios/terapia-capilar-consciente.html">
-                    <div class="package-header">
-                        <div class="service-logo">
-                            <img loading="lazy" decoding="async" src="assets/images/plant_icon_v2.webp" alt="Ícono de planta">
-                        </div>
-                        <h3>Terapia<br><span>Capilar Consciente</span></h3>
-                        <p class="service-info-text">Terapia de masaje capilar y relajación profunda.</p>
+                </article>
+                <article class="card card--service" data-href="servicios/terapia-capilar-consciente.html">
+                    <div class="card__icon">
+                        <img loading="lazy" decoding="async" src="assets/images/plant_icon_v2.webp" alt="Ícono de planta" width="90" height="90">
                     </div>
-                    <div class="package-footer">
-                        <a class="btn-outline wompi-btn" href="servicios/terapia-capilar-consciente.html">Ver más
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round" class="feather feather-arrow-right">
-                                <line x1="5" y1="12" x2="19" y2="12"></line>
-                                <polyline points="12 5 19 12 12 19"></polyline>
-                            </svg>
-                        </a>
+                    <h3>Terapia Capilar Consciente</h3>
+                    <p>Terapia de masaje capilar y relajación profunda.</p>
+                    <div class="card__footer">
+                        <a class="btn btn--secondary btn--block" href="servicios/terapia-capilar-consciente.html">Ver más <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
                     </div>
-                </div>
-
-                <!-- 3. Yoga y Meditación -->
-                <div class="package-card micro-card" data-href="servicios/yoga.html">
-                    <div class="package-header">
-                        <div class="service-logo">
-                            <img loading="lazy" decoding="async" src="assets/images/meditation_icon.webp" alt="Ícono de meditación">
-                        </div>
-                        <h3>Sesiones de<br><span>Kundalini Yoga y Meditación</span></h3>
-                        <p class="service-info-text">Clases y sesiones guiadas para el bienestar integral.</p>
+                </article>
+                <article class="card card--service" data-href="servicios/yoga.html">
+                    <div class="card__icon card__icon--contain">
+                        <img loading="lazy" decoding="async" src="assets/images/meditation_icon.webp" alt="Ícono de meditación" width="90" height="90">
                     </div>
-                    <div class="package-footer">
-                        <a class="btn-outline wompi-btn" href="servicios/yoga.html">Ver más
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round" class="feather feather-arrow-right">
-                                <line x1="5" y1="12" x2="19" y2="12"></line>
-                                <polyline points="12 5 19 12 12 19"></polyline>
-                            </svg>
-                        </a>
+                    <h3>Sesiones de Kundalini Yoga y Meditación</h3>
+                    <p>Clases y sesiones guiadas para el bienestar integral.</p>
+                    <div class="card__footer">
+                        <a class="btn btn--secondary btn--block" href="servicios/yoga.html">Ver más <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
                     </div>
-                </div>
-
-                <!-- 4. Terapia Holística -->
-                <div class="package-card micro-card" data-href="servicios/sesion-unica.html">
-                    <div class="package-header">
-                        <div class="service-logo">
-                            <img loading="lazy" decoding="async" src="assets/images/holistic_icon_v2.webp" alt="Ícono de flor de loto">
-                        </div>
-                        <h3>Terapia<br><span>Holística</span></h3>
-                        <p class="service-info-text">Sesiones holísticas personalizadas para el bienestar integral.</p>
+                </article>
+                <article class="card card--service" data-href="servicios/sesion-unica.html">
+                    <div class="card__icon">
+                        <img loading="lazy" decoding="async" src="assets/images/holistic_icon_v2.webp" alt="Ícono de flor de loto" width="90" height="90">
                     </div>
-                    <div class="package-footer">
-                        <a class="btn-outline wompi-btn" href="servicios/sesion-unica.html">Ver más
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round" class="feather feather-arrow-right">
-                                <line x1="5" y1="12" x2="19" y2="12"></line>
-                                <polyline points="12 5 19 12 12 19"></polyline>
-                            </svg>
-                        </a>
+                    <h3>Terapia Holística</h3>
+                    <p>Sesiones holísticas personalizadas para el bienestar integral.</p>
+                    <div class="card__footer">
+                        <a class="btn btn--secondary btn--block" href="servicios/sesion-unica.html">Ver más <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
                     </div>
-                </div>
-
-                <!-- 5. Servicios a tu Empresa -->
-                <div class="package-card micro-card" data-href="servicios/empresa.html">
-                    <div class="package-header">
-                        <div class="service-logo">
-                            <img loading="lazy" decoding="async" src="assets/images/corporate_icon_v2.webp" alt="Ícono de bienestar corporativo">
-                        </div>
-                        <h3>Servicios a tu<br><span>Empresa</span></h3>
-                        <p class="service-info-text">Programas de bienestar corporativo, yoga y pausas activas.</p>
+                </article>
+                <article class="card card--service" data-href="servicios/empresa.html">
+                    <div class="card__icon">
+                        <img loading="lazy" decoding="async" src="assets/images/corporate_icon_v2.webp" alt="Ícono de bienestar corporativo" width="90" height="90">
                     </div>
-                    <div class="package-footer">
-                        <a class="btn-outline wompi-btn" href="servicios/empresa.html">Ver más
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round" class="feather feather-arrow-right">
-                                <line x1="5" y1="12" x2="19" y2="12"></line>
-                                <polyline points="12 5 19 12 12 19"></polyline>
-                            </svg>
-                        </a>
+                    <h3>Servicios a tu Empresa</h3>
+                    <p>Programas de bienestar corporativo, yoga y pausas activas.</p>
+                    <div class="card__footer">
+                        <a class="btn btn--secondary btn--block" href="servicios/empresa.html">Ver más <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
                     </div>
-                </div>
-
-                <!-- 6. Psiloyoga -->
-                <div class="package-card micro-card" data-href="servicios/psiloyoga.html">
-                    <div class="package-header">
-                        <div class="service-logo">
-                            <img loading="lazy" decoding="async" src="assets/images/psiloyoga_icon.webp" alt="Ícono de psiloyoga">
-                        </div>
-                        <h3>Psiloyoga<br><span>Kundalini y Medicina</span></h3>
-                        <p class="service-info-text">Práctica de Kundalini yoga con microdosis o dosis bajas de psilocibina.
-                        </p>
+                </article>
+                <article class="card card--service" data-href="servicios/psiloyoga.html">
+                    <div class="card__icon">
+                        <img loading="lazy" decoding="async" src="assets/images/psiloyoga_icon.webp" alt="Ícono de psiloyoga" width="90" height="90">
                     </div>
-                    <div class="package-footer">
-                        <a class="btn-outline wompi-btn" href="servicios/psiloyoga.html">Explorar
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round" class="feather feather-arrow-right">
-                                <line x1="5" y1="12" x2="19" y2="12"></line>
-                                <polyline points="12 5 19 12 12 19"></polyline>
-                            </svg>
-                        </a>
+                    <h3>Psiloyoga<span class="card__sub">Kundalini y Medicina</span></h3>
+                    <p>Práctica de Kundalini yoga con microdosis o dosis bajas de psilocibina.</p>
+                    <div class="card__footer">
+                        <a class="btn btn--secondary btn--block" href="servicios/psiloyoga.html">Explorar <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
                     </div>
-                </div>
-
+                </article>
             </div>
         </div>
     </section>
 
     <!-- About Section -->
-    <section id="quien-soy" class="section about mystical-bg bg-unificado">
+    <section id="quien-soy" class="section section--ruled">
         <div class="container">
-            <h2>¿Quién Soy?</h2>
+            <h2 class="section-title">¿Quién Soy?</h2>
             <div class="about-content">
                 <div class="about-text">
                     <p>Soy <strong>Victoria Merling</strong>, una guía espiritual dedicada a acompañar procesos de
@@ -245,27 +178,24 @@
                         contemporáneo.</p>
                     <p><strong>Conecta conmigo directamente: <br> <a
                                 href="https://wa.me/573025611010?text=Conecta%20conmigo%20directamente:" target="_blank" rel="noopener noreferrer"
-                                class="wa-text-link">+57 3025611010</a></strong></p>
+                                class="text-link">+57 3025611010</a></strong></p>
                 </div>
-                <div class="about-image-placeholder">
-                    <div class="profile-container">
-                        <img loading="lazy" decoding="async" src="assets/images/vichoodie.webp" alt="Retrato de Victoria Merling" class="profile-img">
-                    </div>
+                <div class="about-photo">
+                    <img loading="lazy" decoding="async" src="assets/images/vichoodie.webp" alt="Retrato de Victoria Merling" width="380" height="440">
                 </div>
             </div>
         </div>
     </section>
 
-
     <!-- Testimonials Section -->
-    <section id="testimonios" class="testimonials-section mystical-bg bg-unificado">
+    <section id="testimonios" class="section section--ruled">
         <div class="container">
-            <h2>Voces del Camino</h2>
-            <p class="section-subtitle">Lo que dicen quienes han transitado este espacio</p>
-            <div class="testimonial-carousel">
+            <h2 class="section-title">Voces del Camino</h2>
+            <p class="section-lead">Lo que dicen quienes han transitado este espacio</p>
+            <div class="carousel">
                 <div class="testimonial-slide active">
-                    <div class="testimonial-card">
-                        <p class="quote">"Narrar algo desde la experiencia suele ser muy sencillo.<br><br>
+                    <div class="card card--quote">
+                        <p class="quote is-clamped">"Narrar algo desde la experiencia suele ser muy sencillo.<br><br>
                             Expresar desde tu ser interior es maravilloso, un proceso extraordinario, estructurado,
                             organizado y acompañado.
                             Lo digo simplemente porque no es una experiencia que se toma a la ligera, es mas uno no la
@@ -280,37 +210,41 @@
                             Simplemente Honguitos.<br><br>
                             De todo mi proceso en estos años y todos amorosos y sanadores... ha sido el mas bello. Si lo
                             volvería a vivir... SI, mas estructurado mas armonizado."</p>
+                        <button class="btn btn--text quote-toggle" type="button" aria-expanded="false">Leer completo</button>
                         <p class="author-name">Rodrigo</p>
                         <p class="author-service">Sesión Psilocibina</p>
                     </div>
                 </div>
                 <div class="testimonial-slide">
-                    <div class="testimonial-card">
-                        <p class="quote">"En la historia había alguien que me encantaba: Merlín, su tutor, su maestro.<br><br>
+                    <div class="card card--quote">
+                        <p class="quote is-clamped">"En la historia había alguien que me encantaba: Merlín, su tutor, su maestro.<br><br>
                             ¡Ah!, eso fue que el mago le enseñó algo, y yo tenía que saberlo.<br><br>
                             Y así se me pasó la vida, cogiendo ranas, peces, brincando en el monte, pero, ante todo, buscando un maestro. Ansioso de encontrar el mensaje, ansioso de ser adoptado por él, lo busqué en la escuela, en el colegio, en la universidad, en el trabajo, en las artes marciales, en la televisión (Kung Fu), en la música (canción protesta), en la religión (Buda y Jesús), en los libros, en la educación transformacional y en lo esotérico.<br><br>
                             Sólo con los años pude ver que para mí el liderazgo tenía este referente, Merlín.<br><br>
                             Toda mi vida se ha tratado de esto, de buscar un maestro, una extraordinaria historia que ha regido mi vida y que fue inventada por un niño de seis años.<br>
                             Hoy puedo ver que, en el trasfondo, sólo había una idea: encontrar al padre que no había tenido y que lo soñé en la imagen de Merlín: amoroso, generoso y valiente.<br><br>
                             Y ¿Qué tiene que ver Merlín en esta historia? Victoria, nuestra guía, es de apellido Merling, el que escuché como Merlín, al oír su nombre."</p>
+                        <button class="btn btn--text quote-toggle" type="button" aria-expanded="false">Leer completo</button>
                         <p class="author-name">Alberto</p>
                         <p class="author-service">Sesión Psilocibina</p>
                     </div>
                 </div>
                 <div class="testimonial-slide">
-                    <div class="testimonial-card">
-                        <p class="quote">"Creo en las mujeres que buscan la templanza y la paz en su interior.<br><br>
+                    <div class="card card--quote">
+                        <p class="quote is-clamped">"Creo en las mujeres que buscan la templanza y la paz en su interior.<br><br>
                             La compañía y contención de Victoria en la experiencia más profunda de mi alma permanece en el altar de mi corazón. No como una experiencia más de medicinas ancestrales, sino de almas abiertas y de humanas vulnerables en un camino de aprendizaje. Aún quedan rezagos de aquella experiencia que resuena en mi cada vez que me pierdo en el camino.<br><br>
                             El Alma de victoria, la conozco antes de la experiencia y con certeza reconozco lo brillante, dulce y carismática que es, ella con su alma y los niños Santos que solo hablan desde la verdad, crearon en mi un lazo tranquilo, respetuoso y silencioso con mi profunda e inquietante verdad.<br><br>
                             Permanece en mi… Gratitud infinita."</p>
+                        <button class="btn btn--text quote-toggle" type="button" aria-expanded="false">Leer completo</button>
                         <p class="author-name">Anónima</p>
                         <p class="author-service">Sesión Psilocibina</p>
                     </div>
                 </div>
                 <div class="testimonial-slide">
-                    <div class="testimonial-card">
-                        <p class="quote">"Llegamos a La Cocha cargando no solo nuestras maletas, sino años de silencios, malentendidos y esa distancia invisible que a veces crece entre padres e hijos. Sabíamos que nos queríamos por eso decidimos emprender este viaje para sanar pero no sabíamos por dónde empezar.<br><br>
+                    <div class="card card--quote">
+                        <p class="quote is-clamped">"Llegamos a La Cocha cargando no solo nuestras maletas, sino años de silencios, malentendidos y esa distancia invisible que a veces crece entre padres e hijos. Sabíamos que nos queríamos por eso decidimos emprender este viaje para sanar pero no sabíamos por dónde empezar.<br><br>
                         Desde el momento en que conocimos a Victoria Merling, sentimos una calma distinta. Victoria no solo actúa como una guía, ella fue un puente para nuestra reconciliación, su presencia es firmeza y dulzura maternal que te hace sentir que, pase lo que pase durante el viaje con los hongos, estás en un lugar seguro."</p>
+                        <button class="btn btn--text quote-toggle" type="button" aria-expanded="false">Leer completo</button>
                         <p class="author-name">Familia Rosales Pinzón</p>
                         <p class="author-service">Sesión Psilocibina</p>
                     </div>
@@ -330,31 +264,31 @@
     </section>
 
     <!-- Team Section -->
-    <section id="equipo" class="section team-section mystical-bg bg-unificado mystical-bg-deep">
+    <section id="equipo" class="section section--ruled">
         <div class="container">
-            <h2>Nuestro Equipo</h2>
-            <p class="section-desc">
+            <h2 class="section-title">Nuestro Equipo</h2>
+            <p class="section-lead">
                 Terapeutas, psicólogos y yoguis dedicados a tu bienestar integral.
             </p>
 
-            <ul class="team-grid">
-                <li class="team-card">
-                    <div class="team-avatar">
+            <ul class="grid" role="list">
+                <li class="card card--person card--lift">
+                    <div class="avatar">
                         <img loading="lazy" decoding="async" src="assets/images/vichoodie.webp" alt="Retrato de Victoria Merling">
                     </div>
                     <h3>Victoria Merling</h3>
-                    <p class="team-role">Guía · Kundalini Yoga y Medicina Ancestral</p>
-                    <p class="team-bio">Guía espiritual dedicada a acompañar procesos de sanación y despertar de la
+                    <p class="eyebrow">Guía · Kundalini Yoga y Medicina Ancestral</p>
+                    <p>Guía espiritual dedicada a acompañar procesos de sanación y despertar de la
                         consciencia, entre la sabiduría del Kundalini Yoga y la medicina sagrada de la tierra.</p>
                 </li>
 
-                <li class="team-card">
+                <li class="card card--person card--lift">
                     <!-- PENDIENTE: foto de Jose Arbelaez. Al tenerla, reemplazar las iniciales por una etiqueta img (como en la tarjeta de Victoria) -->
-                    <div class="team-avatar" aria-hidden="true">JA</div>
+                    <div class="avatar" aria-hidden="true">JA</div>
                     <h3>Jose Arbelaez</h3>
-                    <p class="team-role">Instructor de Kundalini Yoga y Meditación</p>
+                    <p class="eyebrow">Instructor de Kundalini Yoga y Meditación</p>
                     <!-- PENDIENTE: confirmar esta biografía con Jose (texto heredado de la versión anterior) -->
-                    <p class="team-bio">Instructor certificado en la tradición de Yogi Bhajan. Guía clases con
+                    <p>Instructor certificado en la tradición de Yogi Bhajan. Guía clases con
                         enfoque en activación del sistema nervioso y presencia plena.</p>
                 </li>
 
@@ -362,21 +296,20 @@
                      psicólogo / terapeuta holístico. La versión anterior mostraba "Nombre del Terapeuta"
                      con una biografía genérica; no se publica hasta tener datos reales.
                      Si no hay datos al publicar, eliminar este <li> completo. -->
-                <li class="team-card is-pending" data-pendiente="perfil-terapeuta">
-                    <div class="team-avatar" aria-hidden="true">+</div>
+                <li class="card card--person is-pending" data-pendiente="perfil-terapeuta">
+                    <div class="avatar" aria-hidden="true">+</div>
                     <h3>Próximamente</h3>
-                    <p class="team-role">Psicología · Terapia Holística</p>
-                    <p class="team-bio">Perfil en preparación.</p>
+                    <p class="eyebrow">Psicología · Terapia Holística</p>
+                    <p>Perfil en preparación.</p>
                 </li>
             </ul>
 
             <p class="team-cta">¿Quieres saber quién acompañará tu proceso?
                 <a href="https://wa.me/573025611010?text=Conecta%20conmigo%20directamente:" target="_blank"
-                    rel="noopener noreferrer" class="wa-text-link">Escríbenos por WhatsApp</a>
+                    rel="noopener noreferrer" class="text-link">Escríbenos por WhatsApp</a>
             </p>
         </div>
     </section>
-
 
     <footer>
         <div class="social-icons">
@@ -410,7 +343,6 @@
         <p class="footer-note">Los servicios de este espacio son de carácter holístico y complementario: no sustituyen la atención médica, psicológica ni psiquiátrica profesional.</p>
         <p class="footer-copy">&copy; 2026 Victoria Merling. Todos los derechos reservados.</p>
     </footer>
-
 
     <script src="script.js"></script>
 </body>

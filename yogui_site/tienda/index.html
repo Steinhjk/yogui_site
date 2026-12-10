@@ -67,52 +67,44 @@
     </nav>
 
     <span id="contenido"></span>
-    <section id="tienda" class="section shop mystical-bg bg-tienda">
+    <section id="tienda" class="section section--top section--image bg-herbs">
         <div class="container">
-            <h1 class="page-title">Tienda Holística</h1>
-            <p class="section-subtitle">Medicina de la tierra para tu bienestar</p>
-            <div class="shop-grid">
+            <h1 class="section-title">Tienda Holística</h1>
+            <p class="section-lead">Medicina de la tierra para tu bienestar</p>
+            <div class="grid grid--lg">
                 <!-- Product 1 -->
-                <div class="product-card">
-                    <img loading="lazy" decoding="async" src="../assets/images/cordyceps.webp" alt="Cordyceps Militaris" class="product-image">
-                    <h3>Cordyceps</h3>
-                    <p class="product-details">30 Cápsulas | Extracto Puro</p>
-                    <p class="product-desc">Potencia tu energía vital, resistencia física y libido. El hongo del
-                        rendimiento.</p>
+                <article class="card card--product">
+                    <img loading="lazy" decoding="async" src="../assets/images/cordyceps.webp" alt="Cordyceps Militaris" width="400" height="300">
+                    <h2>Cordyceps</h2>
+                    <p class="eyebrow">30 Cápsulas | Extracto Puro</p>
+                    <p>Potencia tu energía vital, resistencia física y libido. El hongo del rendimiento.</p>
                     <p class="price">$90.000 COP</p>
                     <div class="product-actions">
-                        <button class="btn-outline"
-                            style="color: var(--primary-color); border-color: var(--primary-color);"
-                            onclick="openModal('cordyceps-info')">Ver Detalles</button>
-                        <button class="btn-primary" onclick="initializeWompiPayment('cordyceps')">Pagar con
-                            Wompi</button>
+                        <button class="btn btn--secondary" type="button" onclick="openModal('cordyceps-info')">Ver Detalles</button>
+                        <button class="btn btn--primary" type="button" onclick="initializeWompiPayment('cordyceps')">Pagar con Wompi</button>
                     </div>
-                </div>
+                </article>
                 <!-- Product 2 -->
-                <div class="product-card">
-                    <img loading="lazy" decoding="async" src="../assets/images/lion_mane.webp" alt="Melena de León" class="product-image">
-                    <h3>Melena de León</h3>
-                    <p class="product-details">30 Cápsulas | Nootrópico Natural</p>
-                    <p class="product-desc">Claridad mental, memoria y regeneración neuronal. El alimento para tu
-                        cerebro.</p>
+                <article class="card card--product">
+                    <img loading="lazy" decoding="async" src="../assets/images/lion_mane.webp" alt="Melena de León" width="400" height="300">
+                    <h2>Melena de León</h2>
+                    <p class="eyebrow">30 Cápsulas | Nootrópico Natural</p>
+                    <p>Claridad mental, memoria y regeneración neuronal. El alimento para tu cerebro.</p>
                     <p class="price">$90.000 COP</p>
                     <div class="product-actions">
-                        <button class="btn-outline"
-                            style="color: var(--primary-color); border-color: var(--primary-color);"
-                            onclick="openModal('melena-info')">Ver Detalles</button>
-                        <button class="btn-primary" onclick="initializeWompiPayment('melena-de-leon')">Pagar con
-                            Wompi</button>
+                        <button class="btn btn--secondary" type="button" onclick="openModal('melena-info')">Ver Detalles</button>
+                        <button class="btn btn--primary" type="button" onclick="initializeWompiPayment('melena-de-leon')">Pagar con Wompi</button>
                     </div>
-                </div>
+                </article>
             </div>
-            <p class="shipping-note">* Envíos a toda Colombia.</p>
+            <p class="shipping-note note">* Envíos a toda Colombia.</p>
         </div>
     </section>
 
     <!-- Product Detail Modals -->
     <div id="modal-cordyceps-info" class="modal">
         <div class="modal-content">
-            <span class="close" onclick="closeModal('cordyceps-info')">&times;</span>
+            <button class="close" type="button" aria-label="Cerrar" onclick="closeModal('cordyceps-info')">&times;</button>
             <h2>Cordyceps Militaris</h2>
             <div class="modal-body">
                 <h3>Mecanismo de Acción Científico</h3>
@@ -133,25 +125,24 @@
 
                 <h3>Bibliografía</h3>
                 <div class="references">
-                    <p class="ref-item">1. Ko, K. M., & Leung, H. Y. (2007). Enhancement of ATP generation capacity...
+                    <p>1. Ko, K. M., & Leung, H. Y. (2007). Enhancement of ATP generation capacity...
                         <em>Chinese Medicine</em>.
                     </p>
-                    <p class="ref-item">2. Xu, Y. F. (2016). Effect of Polysaccharide from Cordyceps militaris on
+                    <p>2. Xu, Y. F. (2016). Effect of Polysaccharide from Cordyceps militaris on
                         Physical Fatigue... <em>Journal of Food and Nutrition Research</em>.</p>
-                    <p class="ref-item">3. Hirsch, K. R., et al. (2017). Cordyceps militaris improves tolerance to
+                    <p>3. Hirsch, K. R., et al. (2017). Cordyceps militaris improves tolerance to
                         high-intensity exercise... <em>Journal of Dietary Supplements</em>.</p>
                 </div>
             </div>
             <div class="modal-footer">
-                <button class="btn-primary"
-                    onclick="closeModal('cordyceps-info'); initializeWompiPayment('cordyceps')">Pagar con Wompi</button>
+                <button class="btn btn--primary" type="button" onclick="closeModal('cordyceps-info'); initializeWompiPayment('cordyceps')">Pagar con Wompi</button>
             </div>
         </div>
     </div>
 
     <div id="modal-melena-info" class="modal">
         <div class="modal-content">
-            <span class="close" onclick="closeModal('melena-info')">&times;</span>
+            <button class="close" type="button" aria-label="Cerrar" onclick="closeModal('melena-info')">&times;</button>
             <h2>Melena de León (Hericium erinaceus)</h2>
             <div class="modal-body">
                 <h3>Mecanismo de Acción Científico</h3>
@@ -172,117 +163,65 @@
 
                 <h3>Bibliografía</h3>
                 <div class="references">
-                    <p class="ref-item">1. Lai, P. L., et al. (2013). Neurotrophic properties of the Lion's Mane
+                    <p>1. Lai, P. L., et al. (2013). Neurotrophic properties of the Lion's Mane
                         medicinal mushroom... <em>International Journal of Medicinal Mushrooms</em>.</p>
-                    <p class="ref-item">2. Mori, K., et al. (2009). Improving effects of the mushroom Yamabushitake...
+                    <p>2. Mori, K., et al. (2009). Improving effects of the mushroom Yamabushitake...
                         on mild cognitive impairment: a double-blind placebo-controlled clinical trial. <em>Phytotherapy
                             Research</em>.</p>
-                    <p class="ref-item">3. Wong, K. H., et al. (2012). Neuroregenerative potential of lion's mane
+                    <p>3. Wong, K. H., et al. (2012). Neuroregenerative potential of lion's mane
                         mushroom... <em>International Journal of Molecular Sciences</em>.</p>
                 </div>
             </div>
             <div class="modal-footer">
-                <button class="btn-primary"
-                    onclick="closeModal('melena-info'); initializeWompiPayment('melena-de-leon')">Pagar con
+                <button class="btn btn--primary" type="button" onclick="closeModal('melena-info'); initializeWompiPayment('melena-de-leon')">Pagar con
                     Wompi</button>
             </div>
-        </div>
-    </div>
-
-    <!-- Order Modal -->
-    <div id="modal-pedido" class="modal">
-        <div class="modal-content">
-            <span class="close" onclick="closeModal('pedido')">&times;</span>
-            <h2>Finalizar Pedido</h2>
-            <form class="booking-form" action="https://formsubmit.co/steinhjk@gmail.com" method="POST">
-                <input type="hidden" name="_subject" value="Nuevo Pedido Tienda - Victoria Merling">
-                <input type="hidden" name="_captcha" value="false">
-                <input type="hidden" name="_autoresponse"
-                    value="Gracias por tu pedido. Por favor realiza la transferencia a la cuenta Bancolombia XXXX y envía el comprobante.">
-
-                <div class="form-group">
-                    <label>Producto</label>
-                    <select name="producto" id="order-product" required>
-                        <option value="Cordyceps">Cordyceps (30 caps) - $90.000</option>
-                        <option value="Melena de León">Melena de León (30 caps) - $90.000</option>
-                    </select>
-                </div>
-                <div class="form-group">
-                    <label>Cantidad</label>
-                    <div class="quantity-control">
-                        <input type="number" name="cantidad" value="1" min="1" max="10" required>
-                    </div>
-                </div>
-                <div class="form-group">
-                    <label>Nombre Completo</label>
-                    <input type="text" name="nombre" required>
-                </div>
-                <div class="form-group">
-                    <label>Celular</label>
-                    <input type="tel" name="celular" required>
-                </div>
-                <div class="form-group">
-                    <label>Dirección de Envío (Solo Colombia)</label>
-                    <input type="text" name="direccion" required placeholder="Ciudad, Barrio, Dirección">
-                </div>
-                <div class="form-group">
-                    <label>Email</label>
-                    <input type="email" name="email" required>
-                </div>
-
-                <p class="note" style="margin-bottom: 1.5rem;">Pagos vía transferencia Bancolombia a la cuenta
-                    <strong>XXXX</strong>.
-                </p>
-                <button type="submit" class="btn-primary">Confirmar Pedido</button>
-            </form>
         </div>
     </div>
 
     <!-- Modal: Datos del Cliente para Wompi -->
     <div id="modal-wompi-customer" class="modal">
         <div class="modal-content">
-            <span class="close" onclick="closeModal('wompi-customer')">&times;</span>
+            <button class="close" type="button" aria-label="Cerrar" onclick="closeModal('wompi-customer')">&times;</button>
             <h2>Datos de Envío</h2>
             <form id="wompi-customer-form" class="booking-form">
                 <input type="hidden" id="wompi-product-id" value="">
 
                 <div class="form-group">
                     <label>Producto</label>
-                    <p id="wompi-product-name" style="font-weight: bold; color: var(--primary-color);"></p>
+                    <p id="wompi-product-name" class="form-value"></p>
                 </div>
                 <div class="form-group">
-                    <label>Cantidad</label>
-                    <div class="quantity-control">
-                        <input type="number" id="wompi-quantity" value="1" min="1" max="10" required>
-                    </div>
-                    <p id="wompi-total" style="margin-top: 0.5rem; font-weight: bold;"></p>
+                    <label for="wompi-quantity">Cantidad</label>
+                    <input type="number" id="wompi-quantity" value="1" min="1" max="10" required>
+                    <p id="wompi-total" class="form-value"></p>
                 </div>
                 <div class="form-group">
-                    <label>Nombre Completo *</label>
+                    <label for="wompi-name">Nombre Completo *</label>
                     <input type="text" id="wompi-name" required placeholder="Tu nombre completo">
                 </div>
                 <div class="form-group">
-                    <label>Email *</label>
+                    <label for="wompi-email">Email *</label>
                     <input type="email" id="wompi-email" required placeholder="tu@email.com">
                 </div>
                 <div class="form-group">
-                    <label>Celular *</label>
+                    <label for="wompi-phone">Celular *</label>
                     <input type="tel" id="wompi-phone" required placeholder="3001234567">
                 </div>
                 <div class="form-group">
-                    <label>Dirección de Envío *</label>
+                    <label for="wompi-address">Dirección de Envío *</label>
                     <input type="text" id="wompi-address" required placeholder="Ciudad, Barrio, Dirección completa">
                 </div>
 
-                <button type="submit" class="btn-primary" style="width: 100%;">Continuar al Pago</button>
+                <button type="submit" class="btn btn--primary btn--block">Continuar al Pago</button>
             </form>
         </div>
     </div>
 
     <!-- Modal: Resultado del Pago -->
     <div id="modal-payment-result" class="modal">
-        <div class="modal-content" style="text-align: center;">
-            <span class="close" onclick="closeModal('payment-result')">&times;</span>
+        <div class="modal-content modal-content--center">
+            <button class="close" type="button" aria-label="Cerrar" onclick="closeModal('payment-result')">&times;</button>
             <div id="payment-result-content">
                 <!-- Contenido dinámico -->
             </div>

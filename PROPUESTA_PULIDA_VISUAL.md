@@ -112,6 +112,26 @@ Jose Arbelaez conserva el cargo y la biografía que ya estaban en el repo; su av
 
 ## C. Propuesta visual
 
+> **Estado (10 de diciembre de 2026): la sección C quedó aplicada en la rama `auditoria-pulida-visual`**, salvo lo que depende de contenido o de una decisión tuya. Lo que sigue se conserva como registro de la propuesta; las columnas "Hoy" y "Antes" describen el sitio previo.
+>
+> **Aplicado**
+> - `styles.css` reescrito desde cero: de 2.552 a unas 1.370 líneas, 12 secciones comentadas, un solo juego de variables (`--bg`, `--surface`, `--text`, `--text-soft`, `--accent`, `--gold-line`, escala `--fs-*`, `--radius`, `--space-section`, `--container`). Las variables antiguas (`--primary-color`, `--dark-bg`, `--text-muted`, arcoíris…) ya no existen.
+> - Las 14 páginas quedaron sin bloques `<style>` y sin estilos en línea (antes: 11 páginas con bloques propios).
+> - Componentes únicos: una tarjeta base `.card` con modificadores (`--service`, `--panel`, `--person`, `--quote`, `--media`, `--product`, `--resource`, `--link`); tres botones (`.btn--primary`, `.btn--secondary`, `.btn--text`); una cabecera `.page-hero` con un modificador por página; `.chip` para filtros y pestañas; modales en vidrio oscuro.
+> - C.1: títulos en tipo oración ("Reiki", "Psiloyoga", "Bienestar Corporativo"…); escala tipográfica única.
+> - C.2: fondo unificado en `#1a1a18`, texto secundario `#c9c4b6`, botón de WhatsApp en contorno salvia con el ícono en verde, velo arcoíris de la portada eliminado.
+> - C.3: contenedor de 1100 px, separación de secciones y radio de 16 px únicos.
+> - C.6: portada con "Ver servicios" y "Escríbeme"; testimonios con extracto y "Leer completo"; títulos de servicio en una línea; los 13 `iframe` de YouTube son ahora miniaturas que cargan el reproductor al hacer clic (dominio `youtube-nocookie.com`); la barra de navegación se vuelve opaca al desplazarse.
+> - C.7: jerarquía `h1 → h2 → h3` correcta en las 14 páginas. `script.js` reorganizado: Bitácora ya no trae su propio script y usa el común; el resultado del pago se construye con nodos de texto en vez de HTML.
+> - **Eliminado (anotado):** el modal `#modal-pedido` de `tienda/index.html`. Ningún botón lo abría; contenía un formulario hacia formsubmit.co con un correo personal y el texto "cuenta Bancolombia XXXX". Se recupera con `git show 01f23b6:yogui_site/tienda/index.html`.
+>
+> **Sigue pendiente**
+> - C.5 (fotografías reales, íconos de Reiki/Sonoterapia/Meditación, fotos de Bitácora): depende de material tuyo.
+> - C.4, plantilla fija de ficha: las fichas comparten componentes, pero no reordené su contenido ni añadí precios que no existen (Reiki, Sonoterapia y Meditación siguen sin precio ni duración).
+> - C.6 Tienda (enlaces de pago de Wompi en vez del backend en `localhost:3000`) y Bitácora (galería o blog): son decisiones tuyas.
+> - C.7.4 (generador estático): no aplicado; la navegación y el pie siguen copiados en 14 archivos.
+> - No probado: pago real con Wompi, reproducción de cada video, navegadores que no sean Chromium.
+
 El sitio ya tiene una identidad reconocible: fondo casi negro, texto crema, verde salvia, serif Cormorant para títulos, tarjetas translúcidas con borde dorado. La propuesta no la cambia: la **ordena**, porque hoy cada página la interpreta a su manera.
 
 ### C.1 Tipografía

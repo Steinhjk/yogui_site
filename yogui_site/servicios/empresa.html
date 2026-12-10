@@ -22,125 +22,6 @@
         href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Montserrat:wght@300;400;500;600&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="../styles.css">
-    <style>
-        .service-page-hero {
-            height: 60vh;
-            background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../assets/images/empresa_hero_nature_office.webp');
-            background-size: cover;
-            background-position: center;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-        }
-
-        .service-content {
-            padding: 4rem 10%;
-            background-color: var(--dark-bg);
-            color: var(--text-main);
-            min-height: 40vh;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 2rem;
-        }
-
-        .corporate-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 3rem;
-            width: 100%;
-            max-width: 1200px;
-            margin-top: 2rem;
-        }
-
-        .corporate-card {
-            background: rgba(255, 255, 255, 0.03);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            border-radius: 20px;
-            padding: 2.5rem;
-            transition: transform 0.3s ease;
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
-        }
-
-        .corporate-card:hover {
-            transform: translateY(-10px);
-            background: rgba(255, 255, 255, 0.05);
-            border-color: var(--accent-color);
-        }
-
-        .card-header h3 {
-            color: var(--secondary-color);
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 1.8rem;
-            margin-bottom: 0.5rem;
-        }
-
-        .card-body p {
-            line-height: 1.6;
-            color: var(--text-muted);
-        }
-
-        .card-highlights {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-        }
-
-        .card-highlights li {
-            margin-bottom: 0.8rem;
-            display: flex;
-            align-items: center;
-            gap: 0.8rem;
-            font-size: 0.95rem;
-        }
-
-        .card-highlights li::before {
-            content: "✦";
-            color: var(--accent-color);
-        }
-
-        .whatsapp-btn {
-            background-color: #25D366;
-            color: white;
-            padding: 1rem 2rem;
-            border-radius: 30px;
-            font-weight: 600;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            transition: transform 0.3s;
-            margin: 3rem 0;
-            text-decoration: none;
-        }
-
-        .whatsapp-btn:hover {
-            transform: scale(1.05);
-        }
-
-        .disclaimer-secular {
-            margin-top: 4rem;
-            margin-left: auto;
-            margin-right: auto;
-            padding: 2rem;
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
-            text-align: center;
-            max-width: 900px;
-        }
-
-        .disclaimer-secular p {
-            font-size: 0.85rem;
-            color: var(--text-muted);
-            line-height: 1.6;
-            font-style: italic;
-        }
-
-        footer {
-            background-image: linear-gradient(rgba(13, 13, 12, 0.8), rgba(13, 13, 12, 0.9)), url('../assets/images/hero_background.webp') !important;
-        }
-    </style>
 </head>
 
 <body>
@@ -183,52 +64,35 @@
         <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">☰</button>
     </nav>
 
-    <header id="contenido" class="service-page-hero">
-        <div class="hero-content">
-            <h1>BIENESTAR CORPORATIVO</h1>
-            <p>Elevando el potencial humano en las organizaciones</p>
-        </div>
+    <header id="contenido" class="page-hero page-hero--empresa">
+        <h1>Bienestar Corporativo</h1>
+        <p>Elevando el potencial humano en las organizaciones</p>
     </header>
 
-    <section class="service-content">
-        <div class="container" style="text-align: center;">
-            <p
-                style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.4rem; max-width: 800px; margin: 0 auto 3rem; color: var(--secondary-color);">
+    <section class="section">
+        <div class="container service-body">
+            <blockquote class="pullquote">
                 "La creatividad es la inteligencia divirtiéndose."
-                <br>
-                <span
-                    style="font-size: 1rem; font-family: 'Montserrat', sans-serif; font-style: normal; display: block; margin-top: 1rem; color: var(--text-muted);">—
-                    Albert Einstein</span>
-            </p>
+                <cite>— Albert Einstein</cite>
+            </blockquote>
 
-            <div class="corporate-grid">
-                <!-- Program 1: Morning Yoga -->
-                <div class="corporate-card">
-                    <div class="card-header">
-                        <h3>Yoga al Amanecer<br><span>Laboral</span></h3>
-                    </div>
-                    <div class="card-body">
-                        <p>Diseñado para equipos que buscan iniciar su jornada con claridad, enfoque y una energía
-                            renovada directamente en sus oficinas.</p>
-                    </div>
-                    <ul class="card-highlights">
+            <div class="grid grid--lg">
+                <div class="card card--panel card--lift">
+                    <h2>Yoga al Amanecer Laboral</h2>
+                    <p>Diseñado para equipos que buscan iniciar su jornada con claridad, enfoque y una energía
+                        renovada directamente en sus oficinas.</p>
+                    <ul class="list list--check">
                         <li>Sesiones de 60 minutos</li>
                         <li>Tecnología de Kundalini Yoga</li>
                         <li>Enfoque en vitalidad y calma mental</li>
                         <li>Antes de iniciar la jornada laboral</li>
                     </ul>
                 </div>
-
-                <!-- Program 2: Pausas Activas Conscientes -->
-                <div class="corporate-card">
-                    <div class="card-header">
-                        <h3>Pausas Activas<br><span>Conscientes</span></h3>
-                    </div>
-                    <div class="card-body">
-                        <p>Breves intervenciones de movimiento y meditación para resetear el sistema nervioso y
-                            restaurar la salud física durante el día.</p>
-                    </div>
-                    <ul class="card-highlights">
+                <div class="card card--panel card--lift">
+                    <h2>Pausas Activas Conscientes</h2>
+                    <p>Breves intervenciones de movimiento y meditación para resetear el sistema nervioso y
+                        restaurar la salud física durante el día.</p>
+                    <ul class="list list--check">
                         <li>15 min de movimiento consciente</li>
                         <li>5 min de meditación científica</li>
                         <li>Alivio de tensión músculo-esquelética</li>
@@ -237,42 +101,31 @@
                 </div>
             </div>
 
-            <div class="science-box"
-                style="max-width: 1200px; margin: 4rem auto 1rem; background: rgba(255, 255, 255, 0.02); padding: 3rem; text-align: left; border: 1px solid rgba(212,175,55,0.2);">
-                <h3
-                    style="color: var(--secondary-color); font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; margin-bottom: 1.5rem;">
-                    Respaldo Científico</h3>
-                <p style="color: var(--text-muted); line-height: 1.6; margin-bottom: 1.5rem;">Numerosos estudios
-                    respaldan que las intervenciones basadas en Mindfulness y Yoga en entornos laborales generan mejoras
-                    significativas en el rendimiento, la concentración y la reducción del Burnout.</p>
-                <ul style="list-style: none; padding: 0; color: var(--text-main); font-size: 0.95rem;">
-                    <li style="margin-bottom: 1rem;">✦ <strong>Harvard Business Review:</strong> <a
-                            href="https://hbr.org/2015/12/how-meditation-benefits-ceos" target="_blank" rel="noopener noreferrer"
-                            style="color: var(--accent-color); text-decoration: underline;">How Meditation Benefits
-                            CEOs</a> - Impacto neurológico en la toma de decisiones.</li>
-                    <li style="margin-bottom: 1rem;">✦ <strong>Journal of Occupational Health Psychology:</strong> <a
-                            href="https://psycnet.apa.org/record/2014-19047-001" target="_blank" rel="noopener noreferrer"
-                            style="color: var(--accent-color); text-decoration: underline;">Mindfulness en el
-                            trabajo</a> - Reducción del agotamiento emocional y mejora en la satisfacción laboral.</li>
-                    <li style="margin-bottom: 1rem;">✦ <strong>NCBI / PubMed:</strong> <a
-                            href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3441551/" target="_blank" rel="noopener noreferrer"
-                            style="color: var(--accent-color); text-decoration: underline;">The Effect of Yoga on Stress
-                            and Anxiety</a> - Cómo 8 semanas de yoga regular reducen drásticamente niveles de cortisol.
-                    </li>
+            <div class="card card--panel">
+                <h2>Respaldo Científico</h2>
+                <p>Numerosos estudios respaldan que las intervenciones basadas en Mindfulness y Yoga en entornos
+                    laborales generan mejoras significativas en el rendimiento, la concentración y la reducción del
+                    Burnout.</p>
+                <ul class="list list--check">
+                    <li><span><strong>Harvard Business Review:</strong> <a class="text-link"
+                                href="https://hbr.org/2015/12/how-meditation-benefits-ceos" target="_blank"
+                                rel="noopener noreferrer">How Meditation Benefits CEOs</a> - Impacto neurológico en la
+                            toma de decisiones.</span></li>
+                    <li><span><strong>Journal of Occupational Health Psychology:</strong> <a class="text-link"
+                                href="https://psycnet.apa.org/record/2014-19047-001" target="_blank"
+                                rel="noopener noreferrer">Mindfulness en el trabajo</a> - Reducción del agotamiento
+                            emocional y mejora en la satisfacción laboral.</span></li>
+                    <li><span><strong>NCBI / PubMed:</strong> <a class="text-link"
+                                href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3441551/" target="_blank"
+                                rel="noopener noreferrer">The Effect of Yoga on Stress and Anxiety</a> - Cómo 8 semanas
+                            de yoga regular reducen drásticamente niveles de cortisol.</span></li>
                 </ul>
             </div>
 
-            <a href="https://wa.me/573025611010?text=Hola%20Victoria,%20quisiera%20cotizar%20servicios%20de%20bienestar%20para%20mi%20empresa."
-                class="whatsapp-btn" target="_blank" rel="noopener noreferrer">
-                Solicitar Propuesta para mi Empresa
-            </a>
+            <a class="btn btn--secondary" href="https://wa.me/573025611010?text=Hola%20Victoria,%20quisiera%20cotizar%20servicios%20de%20bienestar%20para%20mi%20empresa." target="_blank" rel="noopener noreferrer"><svg class="icon-wa" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" /></svg>Solicitar Propuesta para mi Empresa</a>
 
-            <div class="disclaimer-secular">
-                <p>
-                    <strong>Enfoque:</strong> Nuestras prácticas tienen un enfoque médico-científico de bienestar
-                    fisiológico y neurológico. Respetamos todas las creencias.
-                </p>
-            </div>
+            <p class="notice notice--plain"><strong>Enfoque:</strong> Nuestras prácticas tienen un enfoque
+                médico-científico de bienestar fisiológico y neurológico. Respetamos todas las creencias.</p>
         </div>
     </section>
 

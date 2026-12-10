@@ -64,151 +64,92 @@
         <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">☰</button>
     </nav>
 
-    <!-- Services Section (Triad Layout) -->
     <span id="contenido"></span>
-    <section id="servicios" class="section services-triad mystical-bg bg-caminos" style="margin-top: 0;">
+    <section id="servicios" class="section section--top section--image bg-jungle">
         <div class="container">
-            <h1 class="white-text">Caminos de Sanación</h1>
-            <p class="services-enfoque"
-                style="max-width:800px; margin: 0 auto 3rem; text-align:center; color: var(--text-muted);">
+            <h1 class="section-title">Caminos de Sanación</h1>
+            <p class="section-lead note">
                 <strong>Enfoque:</strong> Nuestras prácticas tienen un enfoque médico-científico de bienestar
-                fisiológico y neurológico. Respetamos todas las creencias.</p>
-            <div class="triad-grid">
-                <!-- 1. Sesión hongos -->
-                <div class="package-card micro-card" data-href="psilocibina.html">
-                    <div class="package-header">
-                        <div class="service-logo"><img loading="lazy" decoding="async" src="../assets/images/mushroom_icon_v2.webp" alt="Ícono de hongo">
-                        </div>
-                        <h3>Sesión con<br><span>Psilocibina</span></h3>
-                        <p class="service-info-text">Información de sesiones con hongos y sus beneficios.</p>
+                fisiológico y neurológico. Respetamos todas las creencias.
+            </p>
+            <div class="grid grid--3">
+                <article class="card card--service" data-href="psilocibina.html">
+                    <div class="card__icon">
+                        <img loading="lazy" decoding="async" src="../assets/images/mushroom_icon_v2.webp" alt="Ícono de hongo" width="90" height="90">
                     </div>
-                    <div class="package-footer">
-                        <a class="btn-outline wompi-btn" href="psilocibina.html">Ver más
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round" class="feather feather-arrow-right">
-                                <line x1="5" y1="12" x2="19" y2="12"></line>
-                                <polyline points="12 5 19 12 12 19"></polyline>
-                            </svg>
-                        </a>
+                    <h2>Sesión con Psilocibina</h2>
+                    <p>Información de sesiones con hongos y sus beneficios.</p>
+                    <div class="card__footer">
+                        <a class="btn btn--secondary btn--block" href="psilocibina.html">Ver más <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
                     </div>
-                </div>
-                <!-- 2. Terapia Capilar Consciente -->
-                <div class="package-card micro-card" data-href="terapia-capilar-consciente.html">
-                    <div class="package-header">
-                        <div class="service-logo">
-                            <img loading="lazy" decoding="async" src="../assets/images/plant_icon_v2.webp" alt="Ícono de planta">
-                        </div>
-                        <h3>Terapia<br><span>Capilar Consciente</span></h3>
-                        <p class="service-info-text">Terapia de masaje capilar y relajación profunda.</p>
+                </article>
+                <article class="card card--service" data-href="terapia-capilar-consciente.html">
+                    <div class="card__icon">
+                        <img loading="lazy" decoding="async" src="../assets/images/plant_icon_v2.webp" alt="Ícono de planta" width="90" height="90">
                     </div>
-                    <div class="package-footer">
-                        <a class="btn-outline wompi-btn" href="terapia-capilar-consciente.html">Ver más
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round" class="feather feather-arrow-right">
-                                <line x1="5" y1="12" x2="19" y2="12"></line>
-                                <polyline points="12 5 19 12 12 19"></polyline>
-                            </svg>
-                        </a>
+                    <h2>Terapia Capilar Consciente</h2>
+                    <p>Terapia de masaje capilar y relajación profunda.</p>
+                    <div class="card__footer">
+                        <a class="btn btn--secondary btn--block" href="terapia-capilar-consciente.html">Ver más <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
                     </div>
-                </div>
-                <!-- 3. Yoga y Meditación -->
-                <div class="package-card micro-card" data-href="yoga.html">
-                    <div class="package-header">
-                        <div class="service-logo"><img loading="lazy" decoding="async" src="../assets/images/meditation_icon.webp"
-                                alt="Ícono de meditación">
-                        </div>
-                        <h3>Sesiones de<br><span>Kundalini Yoga y Meditación</span></h3>
-                        <p class="service-info-text">Clases y sesiones guiadas para el bienestar integral.</p>
+                </article>
+                <article class="card card--service" data-href="yoga.html">
+                    <div class="card__icon card__icon--contain">
+                        <img loading="lazy" decoding="async" src="../assets/images/meditation_icon.webp" alt="Ícono de meditación" width="90" height="90">
                     </div>
-                    <div class="package-footer">
-                        <a class="btn-outline wompi-btn" href="yoga.html">Ver más
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round" class="feather feather-arrow-right">
-                                <line x1="5" y1="12" x2="19" y2="12"></line>
-                                <polyline points="12 5 19 12 12 19"></polyline>
-                            </svg>
-                        </a>
+                    <h2>Sesiones de Kundalini Yoga y Meditación</h2>
+                    <p>Clases y sesiones guiadas para el bienestar integral.</p>
+                    <div class="card__footer">
+                        <a class="btn btn--secondary btn--block" href="yoga.html">Ver más <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
                     </div>
-                </div>
-                <!-- 4. Terapia Holística -->
-                <div class="package-card micro-card" data-href="sesion-unica.html">
-                    <div class="package-header">
-                        <div class="service-logo"><img loading="lazy" decoding="async" src="../assets/images/holistic_icon_v2.webp" alt="Ícono de flor de loto">
-                        </div>
-                        <h3>Terapia<br><span>Holística</span></h3>
-                        <p class="service-info-text">Sesiones holísticas personalizadas para el bienestar integral.</p>
+                </article>
+                <article class="card card--service" data-href="sesion-unica.html">
+                    <div class="card__icon">
+                        <img loading="lazy" decoding="async" src="../assets/images/holistic_icon_v2.webp" alt="Ícono de flor de loto" width="90" height="90">
                     </div>
-                    <div class="package-footer">
-                        <a class="btn-outline wompi-btn" href="sesion-unica.html">Ver más
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round" class="feather feather-arrow-right">
-                                <line x1="5" y1="12" x2="19" y2="12"></line>
-                                <polyline points="12 5 19 12 12 19"></polyline>
-                            </svg>
-                        </a>
+                    <h2>Terapia Holística</h2>
+                    <p>Sesiones holísticas personalizadas para el bienestar integral.</p>
+                    <div class="card__footer">
+                        <a class="btn btn--secondary btn--block" href="sesion-unica.html">Ver más <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
                     </div>
-                </div>
-                <!-- 5. Servicios a tu Empresa -->
-                <div class="package-card micro-card" data-href="empresa.html">
-                    <div class="package-header">
-                        <div class="service-logo"><img loading="lazy" decoding="async" src="../assets/images/corporate_icon_v2.webp"
-                                alt="Ícono de bienestar corporativo">
-                        </div>
-                        <h3>Servicios a tu<br><span>Empresa</span></h3>
-                        <p class="service-info-text">Programas de bienestar corporativo, yoga y pausas activas.</p>
+                </article>
+                <article class="card card--service" data-href="empresa.html">
+                    <div class="card__icon">
+                        <img loading="lazy" decoding="async" src="../assets/images/corporate_icon_v2.webp" alt="Ícono de bienestar corporativo" width="90" height="90">
                     </div>
-                    <div class="package-footer">
-                        <a class="btn-outline wompi-btn" href="empresa.html">Ver más
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round" class="feather feather-arrow-right">
-                                <line x1="5" y1="12" x2="19" y2="12"></line>
-                                <polyline points="12 5 19 12 12 19"></polyline>
-                            </svg>
-                        </a>
+                    <h2>Servicios a tu Empresa</h2>
+                    <p>Programas de bienestar corporativo, yoga y pausas activas.</p>
+                    <div class="card__footer">
+                        <a class="btn btn--secondary btn--block" href="empresa.html">Ver más <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
                     </div>
-                </div>
-                <!-- 6. Psiloyoga -->
-                <div class="package-card micro-card" data-href="psiloyoga.html">
-                    <div class="package-header">
-                        <div class="service-logo">
-                            <img loading="lazy" decoding="async" src="../assets/images/psiloyoga_icon.webp" alt="Ícono de psiloyoga">
-                        </div>
-                        <h3>Psiloyoga<br><span>Kundalini y Medicina</span></h3>
-                        <p class="service-info-text">Práctica de Kundalini yoga con microdosis o dosis bajas de psilocibina.
-                        </p>
+                </article>
+                <article class="card card--service" data-href="psiloyoga.html">
+                    <div class="card__icon">
+                        <img loading="lazy" decoding="async" src="../assets/images/psiloyoga_icon.webp" alt="Ícono de psiloyoga" width="90" height="90">
                     </div>
-                    <div class="package-footer">
-                        <a class="btn-outline wompi-btn" href="psiloyoga.html">Explorar
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round" class="feather feather-arrow-right">
-                                <line x1="5" y1="12" x2="19" y2="12"></line>
-                                <polyline points="12 5 19 12 12 19"></polyline>
-                            </svg>
-                        </a>
+                    <h2>Psiloyoga<span class="card__sub">Kundalini y Medicina</span></h2>
+                    <p>Práctica de Kundalini yoga con microdosis o dosis bajas de psilocibina.</p>
+                    <div class="card__footer">
+                        <a class="btn btn--secondary btn--block" href="psiloyoga.html">Explorar <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
                     </div>
-                </div>
+                </article>
             </div>
+
         
             <!-- Servicios complementarios: estas tres páginas existían pero no estaban enlazadas desde ningún lugar -->
             <div class="complement-block">
                 <h2>Terapias complementarias</h2>
                 <p>Prácticas que acompañan y profundizan cada proceso.</p>
-                <div class="complement-grid">
-                    <a class="complement-card" href="reiki.html">
+                <div class="grid grid--sm">
+                    <a class="card card--link" href="reiki.html">
                         <h3>Reiki</h3>
                         <span>Energía universal de sanación</span>
                     </a>
-                    <a class="complement-card" href="sonoterapia.html">
+                    <a class="card card--link" href="sonoterapia.html">
                         <h3>Sonoterapia</h3>
                         <span>Sanación a través del sonido</span>
                     </a>
-                    <a class="complement-card" href="meditacion.html">
+                    <a class="card card--link" href="meditacion.html">
                         <h3>Meditación y Pranayamas</h3>
                         <span>El arte de respirar y estar presente</span>
                     </a>
@@ -216,11 +157,6 @@
             </div>
         </div>
     </section>
-
-
-
-    <!-- Service Modals -->
-
 
     <footer>
         <div class="social-icons">
