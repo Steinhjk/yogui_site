@@ -16,7 +16,10 @@
         .preview-bar { position: sticky; top: 0; z-index: 1000; padding: 1rem var(--gutter); background: rgba(13, 13, 12, 0.95); border-bottom: 1px solid var(--line); text-align: center; }
         .preview-bar h1 { font-size: var(--fs-md); margin-bottom: 0.25rem; }
         .preview-bar p { font-size: var(--fs-xs); color: var(--text-soft); margin-bottom: 0.75rem; }
-        .preview-bar .chip-row { margin-bottom: 0; }
+        .preview-bar .chip-row { margin-bottom: 0.5rem; gap: 0.4rem; }
+        .preview-bar .eyebrow { margin: 0.25rem 0; }
+        .preview-bar .chip { padding: 0.3rem 0.8rem; font-size: 0.72rem; }
+        .preview-bar { position: static; }
         .scenario-label { padding: 2.5rem var(--gutter) 1rem; text-align: center; }
         .scenario-label h2 { font-size: var(--fs-lg); }
         .scenario-label p { max-width: 640px; margin: 0.4rem auto 0; color: var(--text-soft); font-size: var(--fs-sm); }
@@ -35,10 +38,25 @@
 <body>
     <div class="preview-bar">
         <h1>Propuestas de imágenes para la parte baja del inicio</h1>
-        <p>Elige una obra: los escenarios de abajo cambian con ella. Página de trabajo, no enlazada desde el sitio.</p>
-        <div class="chip-row" id="obras">
-            <button class="chip active" type="button" data-art="bosco_jardin_de_las_delicias">El Bosco · El jardín de las delicias</button>
+        <p>Elige una obra: los escenarios de abajo cambian con ella. El jardín de las delicias se queda en Voces del Camino. Página de trabajo, no enlazada desde el sitio.</p>
+        <div id="obras">
+        <p class="eyebrow">Muy conocidas</p>
+        <div class="chip-row">
+            <button class="chip active" type="button" data-art="vangogh_noche_estrellada">Van Gogh · La noche estrellada</button>
+            <button class="chip" type="button" data-art="vangogh_noche_estrellada_rodano">Van Gogh · Noche estrellada sobre el Ródano</button>
+            <button class="chip" type="button" data-art="vangogh_almendro_en_flor">Van Gogh · Almendro en flor</button>
+            <button class="chip" type="button" data-art="botticelli_la_primavera">Botticelli · La primavera</button>
+            <button class="chip" type="button" data-art="botticelli_nacimiento_de_venus">Botticelli · El nacimiento de Venus</button>
+            <button class="chip" type="button" data-art="klimt_el_beso">Klimt · El beso</button>
+            <button class="chip" type="button" data-art="klimt_arbol_de_la_vida">Klimt · El árbol de la vida</button>
+            <button class="chip" type="button" data-art="hokusai_la_gran_ola">Hokusai · La gran ola</button>
+            <button class="chip" type="button" data-art="monet_nenufares">Monet · Nenúfares</button>
+            <button class="chip" type="button" data-art="miguel_angel_creacion_de_adan">Miguel Ángel · La creación de Adán</button>
+            <button class="chip" type="button" data-art="rousseau_gitana_dormida">Rousseau · La gitana dormida</button>
             <button class="chip" type="button" data-art="rousseau_el_sueno">Rousseau · El sueño</button>
+        </div>
+        <p class="eyebrow">Menos conocidas</p>
+        <div class="chip-row">
             <button class="chip" type="button" data-art="redon_ofelia_entre_flores">Redon · Ofelia entre las flores</button>
             <button class="chip" type="button" data-art="redon_buda">Redon · El Buda</button>
             <button class="chip" type="button" data-art="klint_adultez_n7">Af Klint · Adultez</button>
@@ -47,13 +65,14 @@
             <button class="chip" type="button" data-art="haeckel_medusas">Haeckel · Medusas</button>
             <button class="chip" type="button" data-art="blake_escalera_de_jacob">Blake · La escalera de Jacob</button>
         </div>
+        </div>
     </div>
 
     <main id="escenarios">
         <div class="scenario-label">
             <h2>La obra completa</h2>
         </div>
-        <div class="container"><img class="art-plain" id="obra-completa" src="assets/images/obras/bosco_jardin_de_las_delicias.webp" alt="Obra seleccionada"></div>
+        <div class="container"><img class="art-plain" id="obra-completa" src="assets/images/obras/vangogh_noche_estrellada.webp" alt="Obra seleccionada"></div>
 
         <div class="scenario-label">
             <h2>Escenario 1 · Banda entre secciones</h2>
@@ -64,25 +83,7 @@
         </div>
 
         <div class="scenario-label">
-            <h2>Escenario 2 · Fondo de «Voces del Camino»</h2>
-            <p>La obra oscurecida detrás de los testimonios, como está hoy el jardín.</p>
-        </div>
-        <section class="section section--image art-bg">
-            <div class="container">
-                <h2 class="section-title">Voces del Camino</h2>
-                <p class="section-lead">Uniendo caminos y corazones</p>
-                <div class="carousel">
-                    <div class="card card--quote">
-                        <p class="quote">"Narrar algo desde la experiencia suele ser muy sencillo."</p>
-                        <p class="author-name">Rodrigo</p>
-                        <p class="author-service">Sesión Niños Santos</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <div class="scenario-label">
-            <h2>Escenario 3 · Fondo de «Nuestro Equipo»</h2>
+            <h2>Escenario 2 · Fondo de «Nuestro Equipo»</h2>
             <p>La obra oscurecida detrás de las tarjetas del equipo.</p>
         </div>
         <section class="section section--image art-bg">
@@ -109,25 +110,25 @@
         </section>
 
         <div class="scenario-label">
-            <h2>Escenario 4 · Tira de obras</h2>
+            <h2>Escenario 3 · Tira de obras</h2>
             <p>Cuatro obras pequeñas en fila antes del equipo. Este escenario no cambia con el selector: muestra dos combinaciones.</p>
         </div>
         <section class="section">
             <div class="container">
                 <div class="art-strip">
-                    <img loading="lazy" src="assets/images/obras/rousseau_el_sueno.webp" alt="El sueño, de Henri Rousseau">
-                    <img loading="lazy" src="assets/images/obras/redon_ofelia_entre_flores.webp" alt="Ofelia entre las flores, de Odilon Redon">
-                    <img loading="lazy" src="assets/images/obras/klint_adultez_n7.webp" alt="Adultez, de Hilma af Klint">
-                    <img loading="lazy" src="assets/images/obras/blake_escalera_de_jacob.webp" alt="La escalera de Jacob, de William Blake">
+                    <img loading="lazy" src="assets/images/obras/vangogh_noche_estrellada.webp" alt="La noche estrellada, de Van Gogh">
+                    <img loading="lazy" src="assets/images/obras/klimt_el_beso.webp" alt="El beso, de Klimt">
+                    <img loading="lazy" src="assets/images/obras/botticelli_la_primavera.webp" alt="La primavera, de Botticelli">
+                    <img loading="lazy" src="assets/images/obras/hokusai_la_gran_ola.webp" alt="La gran ola, de Hokusai">
                 </div>
-                <p class="note section-lead">Combinación cálida: Rousseau, Redon, Af Klint, Blake.</p>
+                <p class="note section-lead">Las más reconocibles: Van Gogh, Klimt, Botticelli, Hokusai.</p>
                 <div class="art-strip">
-                    <img loading="lazy" src="assets/images/obras/haeckel_hongos.webp" alt="Hongos, de Ernst Haeckel">
-                    <img loading="lazy" src="assets/images/obras/redon_buda.webp" alt="El Buda, de Odilon Redon">
-                    <img loading="lazy" src="assets/images/obras/klint_juventud_n3.webp" alt="Juventud, de Hilma af Klint">
-                    <img loading="lazy" src="assets/images/obras/haeckel_medusas.webp" alt="Medusas, de Ernst Haeckel">
+                    <img loading="lazy" src="assets/images/obras/rousseau_el_sueno.webp" alt="El sueño, de Rousseau">
+                    <img loading="lazy" src="assets/images/obras/vangogh_almendro_en_flor.webp" alt="Almendro en flor, de Van Gogh">
+                    <img loading="lazy" src="assets/images/obras/klimt_arbol_de_la_vida.webp" alt="El árbol de la vida, de Klimt">
+                    <img loading="lazy" src="assets/images/obras/rousseau_gitana_dormida.webp" alt="La gitana dormida, de Rousseau">
                 </div>
-                <p class="note section-lead">Combinación naturaleza y símbolo: Haeckel, Redon, Af Klint, Haeckel.</p>
+                <p class="note section-lead">Naturaleza y sueño: Rousseau, Van Gogh, Klimt, Rousseau.</p>
             </div>
         </section>
     </main>
@@ -141,7 +142,7 @@
             chips.forEach(c => c.classList.toggle('active', c.dataset.art === name));
         };
         chips.forEach(c => c.addEventListener('click', () => setArt(c.dataset.art)));
-        setArt('bosco_jardin_de_las_delicias');
+        setArt('vangogh_noche_estrellada');
     </script>
 </body>
 

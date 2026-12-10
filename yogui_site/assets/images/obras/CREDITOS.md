@@ -15,5 +15,16 @@ optimizada para el sitio.
 | `haeckel_hongos` | Formas artísticas de la naturaleza, lámina 63 (Basimycetes) | Ernst Haeckel | 1904 | Haeckel Basimycetes.jpg |
 | `haeckel_medusas` | Formas artísticas de la naturaleza, lámina 8 (Discomedusae) | Ernst Haeckel | 1904 | Haeckel Discomedusae 8.jpg |
 | `blake_escalera_de_jacob` | La escalera de Jacob | William Blake | c. 1799–1806 | Blake jacobsladder.jpg |
+| `vangogh_noche_estrellada` | La noche estrellada | Vincent van Gogh | 1889 | VanGogh-starry night ballance1.jpg |
+| `vangogh_noche_estrellada_rodano` | Noche estrellada sobre el Ródano | Vincent van Gogh | 1888 | Vincent van Gogh - Starry Night - Google Art Project.jpg |
+| `vangogh_almendro_en_flor` | Almendro en flor | Vincent van Gogh | 1890 | Vincent van Gogh - Almond blossom - Google Art Project.jpg |
+| `botticelli_la_primavera` | La primavera | Sandro Botticelli | c. 1480 | Sandro Botticelli - La Primavera - Google Art Project.jpg |
+| `botticelli_nacimiento_de_venus` | El nacimiento de Venus | Sandro Botticelli | c. 1485 | Sandro Botticelli - La nascita di Venere - Google Art Project - edited.jpg |
+| `klimt_el_beso` | El beso | Gustav Klimt | 1907–1908 | The Kiss - Gustav Klimt - Google Cultural Institute.jpg |
+| `klimt_arbol_de_la_vida` | El árbol de la vida (friso Stoclet) | Gustav Klimt | 1909 | Klimt Tree of Life 1909.jpg |
+| `hokusai_la_gran_ola` | La gran ola de Kanagawa | Katsushika Hokusai | c. 1831 | Great Wave off Kanagawa2.jpg |
+| `monet_nenufares` | Nenúfares, sol poniente | Claude Monet | c. 1915–1926 | Claude Monet - The Water Lilies - Setting Sun - Google Art Project.jpg |
+| `miguel_angel_creacion_de_adan` | La creación de Adán | Miguel Ángel | c. 1511 | Michelangelo - Creation of Adam (cropped).jpg |
+| `rousseau_gitana_dormida` | La gitana dormida | Henri Rousseau | 1897 | La Bohémienne endormie.jpg |
 
 Cada archivo se encuentra en `https://commons.wikimedia.org/wiki/File:` seguido del nombre de la última columna.
