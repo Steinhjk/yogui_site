@@ -634,7 +634,7 @@ a.card:hover,
     border-radius: 50%;
     border: 4px solid #050505;
     box-shadow: 0 0 0 3px var(--ring);
-    background: radial-gradient(circle at 30% 25%, #3a3d31, #141412 75%);
+    background: #2b2e25;
     overflow: hidden;
     font-family: var(--font-serif);
     font-size: 2.4rem;
@@ -896,7 +896,8 @@ a.card:hover,
 }
 
 .page-hero--bitacora {
-    background-image: var(--veil-hero), url('assets/images/shamanic_jungle_bg.webp');
+    background-image: var(--veil-hero), url('assets/images/bitacora_bg.webp');
+    background-position: center 30%;
 }
 
 .page-hero--recursos {
@@ -1822,4 +1823,81 @@ a.card:hover,
     .nav-social-icons .ig-menu.is-open .ig-menu__list {
         transform: translate(-50%, 0);
     }
+}
+
+/* Equipo: Victoria al centro y, debajo, la red de colaboradores */
+.team {
+    display: grid;
+    justify-items: center;
+    gap: 2rem;
+}
+
+.team > .card--person {
+    width: 100%;
+    max-width: 340px;
+}
+
+.card--network {
+    width: 100%;
+    max-width: 720px;
+    padding: 2.25rem clamp(1.5rem, 4vw, 3rem);
+    text-align: center;
+    background: none;
+    border-style: dashed;
+    border-color: rgba(169, 177, 147, 0.4);
+    backdrop-filter: none;
+}
+
+.card--network h3 {
+    margin: 0.5rem 0 1rem;
+    font-size: var(--fs-lg);
+}
+
+.card--network p:not(.eyebrow) {
+    margin-bottom: 0.9rem;
+    color: var(--text-soft);
+}
+
+.card--network .btn {
+    margin-top: 0.5rem;
+}
+
+/* Aviso discreto de página en construcción */
+.soft-notice {
+    padding: 2.5rem 1rem;
+    text-align: center;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+}
+
+.soft-notice h2 {
+    margin: 0.6rem 0 1rem;
+    font-size: var(--fs-lg);
+    font-style: italic;
+    font-weight: 400;
+}
+
+.soft-notice p:not(.eyebrow) {
+    max-width: 520px;
+    margin: 0 auto;
+    color: var(--text-soft);
+}
+
+.soft-notice__actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-top: 1.75rem;
+}
+
+.soft-notice--inline {
+    max-width: 620px;
+    margin: -1.5rem auto 2.5rem;
+    padding: 1.1rem 1rem;
+    font-size: var(--fs-sm);
+}
+
+.soft-notice--inline .eyebrow {
+    margin-bottom: 0.35rem;
 }

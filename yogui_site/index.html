@@ -51,8 +51,8 @@
                 <div class="ig-menu">
                     <button class="ig-menu__toggle" type="button" aria-label="Instagram: elegir cuenta" aria-expanded="false"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"> <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" /> </svg></button>
                     <div class="ig-menu__list">
-                        <a href="https://instagram.com/victoria_merling" target="_blank" rel="noopener noreferrer">@victoria_merling <span>Profesional</span></a>
-                        <a href="https://instagram.com/VicoMerling" target="_blank" rel="noopener noreferrer">@VicoMerling <span>Personal</span></a>
+                        <a href="https://instagram.com/VicoMerling" target="_blank" rel="noopener noreferrer">@VicoMerling <span>Profesional</span></a>
+                        <a href="https://instagram.com/victoria_merling" target="_blank" rel="noopener noreferrer">@victoria_merling <span>Personal</span></a>
                     </div>
                 </div>
                 <a href="https://www.tiktok.com/@victoriamerling" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
@@ -267,8 +267,8 @@
                 Terapeutas, psicólogos y yoguis dedicados a tu bienestar integral.
             </p>
 
-            <ul class="grid" role="list">
-                <li class="card card--person card--lift">
+            <div class="team">
+                <article class="card card--person card--lift">
                     <div class="avatar">
                         <img loading="lazy" decoding="async" src="assets/images/victoria_perfil.webp" alt="Retrato de Victoria Merling" width="240" height="240">
                     </div>
@@ -276,30 +276,20 @@
                     <p class="eyebrow">Guía · Kundalini Yoga y Medicina Ancestral</p>
                     <p>Guía espiritual dedicada a acompañar procesos de sanación y despertar de la
                         consciencia, entre la sabiduría del Kundalini Yoga y la medicina sagrada de la tierra.</p>
-                </li>
+                </article>
 
-                <!-- MARCADOR — integrante por definir: nombre, rol, foto y descripción pendientes -->
-                <li class="card card--person is-pending" data-pendiente="perfil-equipo">
-                    <div class="avatar" aria-hidden="true">–</div>
-                    <h3>-</h3>
-                </li>
-
-                <!-- MARCADOR — CONTENIDO PENDIENTE: nombre, foto y biografía reales del
-                     psicólogo / terapeuta holístico. La versión anterior mostraba "Nombre del Terapeuta"
-                     con una biografía genérica; no se publica hasta tener datos reales.
-                     Si no hay datos al publicar, eliminar este <li> completo. -->
-                <li class="card card--person is-pending" data-pendiente="perfil-terapeuta">
-                    <div class="avatar" aria-hidden="true">+</div>
-                    <h3>Próximamente</h3>
-                    <p class="eyebrow">Psicología · Terapia Holística</p>
-                    <p>Perfil en preparación.</p>
-                </li>
-            </ul>
-
-            <p class="team-cta">¿Quieres saber quién acompañará tu proceso?
-                <a href="https://wa.me/573025611010?text=Conecta%20conmigo%20directamente:" target="_blank"
-                    rel="noopener noreferrer" class="text-link">Escríbenos por WhatsApp</a>
-            </p>
+                <!-- Texto redactado a partir de la indicación de Victoria; ajustar a gusto -->
+                <article class="card card--network">
+                    <p class="eyebrow">Red de colaboradores</p>
+                    <h3>Sesiones integrales, tejidas en red</h3>
+                    <p>Cada proceso pide algo distinto. Por eso, además del acompañamiento de Victoria, una sesión
+                        puede sumar a músicos, DJ, yoguis, psicólogos, terapeutas y artistas de una red de
+                        colaboradores afines.</p>
+                    <p>No hacen parte formal del equipo: se integran por invitación, según la intención de cada
+                        encuentro y su disponibilidad.</p>
+                    <a class="btn btn--text" href="https://wa.me/573025611010?text=Conecta%20conmigo%20directamente:" target="_blank" rel="noopener noreferrer">Consultar disponibilidad</a>
+                </article>
+            </div>
         </div>
     </section>
 
@@ -321,8 +311,8 @@
             <div class="ig-menu">
                 <button class="ig-menu__toggle" type="button" aria-label="Instagram: elegir cuenta" aria-expanded="false"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"> <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" /> </svg></button>
                 <div class="ig-menu__list">
-                    <a href="https://instagram.com/victoria_merling" target="_blank" rel="noopener noreferrer">@victoria_merling <span>Profesional</span></a>
-                    <a href="https://instagram.com/VicoMerling" target="_blank" rel="noopener noreferrer">@VicoMerling <span>Personal</span></a>
+                    <a href="https://instagram.com/VicoMerling" target="_blank" rel="noopener noreferrer">@VicoMerling <span>Profesional</span></a>
+                    <a href="https://instagram.com/victoria_merling" target="_blank" rel="noopener noreferrer">@victoria_merling <span>Personal</span></a>
                 </div>
             </div>
             <a href="https://www.tiktok.com/@victoriamerling" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
