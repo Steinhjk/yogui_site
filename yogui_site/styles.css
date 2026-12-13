@@ -14,7 +14,8 @@
     /* Color */
     --bg: #1a1a18;
     --bg-deep: #0d0d0c;
-    --surface: rgba(46, 46, 42, 0.6);
+    --surface: linear-gradient(rgba(13, 13, 12, 0.5), rgba(13, 13, 12, 0.3));
+    --ring: #7f8769;
     --surface-solid: #23231f;
     --text: #f0e6d2;
     --text-soft: #c9c4b6;
@@ -22,7 +23,7 @@
     --accent-light: #a9b193;
     --on-accent: #1a1a18;
     --line: rgba(255, 255, 255, 0.1);
-    --gold-line: rgba(212, 175, 55, 0.2);
+    --gold-line: rgba(240, 230, 210, 0.12);
     --whatsapp: #25d366;
 
     /* Tipografía */
@@ -535,7 +536,7 @@ footer {
     background: var(--surface);
     border: 1px solid var(--gold-line);
     border-radius: var(--radius);
-    backdrop-filter: blur(10px);
+    backdrop-filter: blur(3px);
     transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -569,8 +570,8 @@ a.card:hover,
     margin: 0 auto 1.1rem;
     border-radius: 50%;
     border: 4px solid #050505;
-    box-shadow: 0 0 0 4px var(--accent-light);
-    background: #050505;
+    box-shadow: 0 0 0 4px var(--ring);
+    background: #fff;
     overflow: hidden;
 }
 
@@ -578,12 +579,6 @@ a.card:hover,
     width: 100%;
     height: 100%;
     object-fit: cover;
-    transform: scale(1.05);
-}
-
-.card__icon--contain img {
-    object-fit: contain;
-    transform: scale(0.85);
 }
 
 .card__sub {
@@ -605,9 +600,8 @@ a.card:hover,
     display: flex;
     align-items: flex-end;
     flex-grow: 1;
+    justify-content: center;
     margin-top: 1.25rem;
-    padding-top: 1.25rem;
-    border-top: 1px solid var(--line);
 }
 
 /* Enlace simple (terapias complementarias) */
@@ -639,7 +633,7 @@ a.card:hover,
     margin-bottom: 1.4rem;
     border-radius: 50%;
     border: 4px solid #050505;
-    box-shadow: 0 0 0 3px var(--accent-light);
+    box-shadow: 0 0 0 3px var(--ring);
     background: radial-gradient(circle at 30% 25%, #3a3d31, #141412 75%);
     overflow: hidden;
     font-family: var(--font-serif);
@@ -1651,17 +1645,181 @@ a.card:hover,
 }
 
 
-/* Testimonios sobre el jardín: la tarjeta es un vidrio oscuro que deja ver la obra,
-   sin el tono oliva ni el borde dorado que la hacían verse sobrepuesta */
-.bg-garden .card--quote {
-    background: linear-gradient(rgba(13, 13, 12, 0.5), rgba(13, 13, 12, 0.3));
-    border-color: rgba(240, 230, 210, 0.1);
-    backdrop-filter: blur(3px);
-    box-shadow: none;
-}
 
 .bg-garden .card--quote .quote,
 .bg-garden .section-title,
 .bg-garden .section-lead {
     text-shadow: 0 1px 12px rgba(0, 0, 0, 0.75);
+}
+
+/* Enlace "Ver más" de las tarjetas de servicio: texto con flecha, sin caja */
+.card__more {
+    gap: 0.5rem;
+    padding-bottom: 0.35rem;
+    border-bottom-color: rgba(169, 177, 147, 0.35);
+}
+
+.card__more .feather {
+    transition: transform 0.25s ease;
+}
+
+.card[data-href]:hover .card__more {
+    color: var(--text);
+    border-bottom-color: var(--text);
+}
+
+.card[data-href]:hover .card__more .feather {
+    transform: translateX(5px);
+}
+
+/* Instagram: un solo ícono que despliega las dos cuentas */
+.ig-menu {
+    position: relative;
+    display: flex;
+}
+
+.ig-menu__toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    background: none;
+    border: 0;
+    color: inherit;
+    cursor: pointer;
+}
+
+.ig-menu__list {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    z-index: 1200;
+    display: grid;
+    min-width: 13.5rem;
+    margin-top: 0.75rem;
+    padding: 0.4rem;
+    background: rgba(13, 13, 12, 0.96);
+    border: 1px solid var(--gold-line);
+    border-radius: var(--radius-sm);
+    box-shadow: var(--shadow);
+    opacity: 0;
+    visibility: hidden;
+    transform: translate(-50%, -6px);
+    transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s;
+}
+
+/* Puente invisible para que el cursor llegue al menú sin que se cierre */
+.ig-menu__list::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: -0.75rem;
+    height: 0.75rem;
+}
+
+.ig-menu:hover .ig-menu__list,
+.ig-menu:focus-within .ig-menu__list,
+.ig-menu.is-open .ig-menu__list {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, 0);
+}
+
+.ig-menu__list a,
+.social-icons .ig-menu__list a {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    width: auto;
+    height: auto;
+    padding: 0.55rem 0.8rem;
+    border: 0;
+    border-radius: 6px;
+    background: none;
+    font-size: var(--fs-sm);
+    font-weight: 500;
+    text-align: left;
+    white-space: nowrap;
+    transform: none;
+}
+
+.ig-menu__list a::after {
+    display: none;
+}
+
+.ig-menu__list a:hover,
+.social-icons .ig-menu__list a:hover {
+    background: rgba(255, 255, 255, 0.07);
+    transform: none;
+}
+
+.ig-menu__list span {
+    font-size: var(--fs-xs);
+    font-weight: 400;
+    color: var(--text-soft);
+}
+
+/* En el pie el menú abre hacia arriba y el botón lleva el mismo círculo que los demás íconos */
+.social-icons .ig-menu__toggle {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--line);
+    color: var(--text-soft);
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.social-icons .ig-menu__toggle:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateY(-3px);
+}
+
+.social-icons .ig-menu__list {
+    top: auto;
+    bottom: 100%;
+    margin: 0 0 0.75rem;
+}
+
+.social-icons .ig-menu__list::before {
+    top: auto;
+    bottom: -0.75rem;
+}
+
+/* En la barra el menú se alinea al borde derecho para no salirse de la pantalla */
+.nav-social-icons {
+    align-items: center;
+}
+
+.nav-social-icons > a {
+    display: flex;
+    padding-bottom: 0;
+}
+
+.nav-social-icons .ig-menu__list {
+    left: auto;
+    right: -3.5rem;
+    transform: translateY(-6px);
+}
+
+.nav-social-icons .ig-menu:hover .ig-menu__list,
+.nav-social-icons .ig-menu:focus-within .ig-menu__list,
+.nav-social-icons .ig-menu.is-open .ig-menu__list {
+    transform: none;
+}
+
+@media (max-width: 768px) {
+    .nav-social-icons .ig-menu__list {
+        right: auto;
+        left: 50%;
+        transform: translate(-50%, -6px);
+    }
+
+    .nav-social-icons .ig-menu:hover .ig-menu__list,
+    .nav-social-icons .ig-menu:focus-within .ig-menu__list,
+    .nav-social-icons .ig-menu.is-open .ig-menu__list {
+        transform: translate(-50%, 0);
+    }
 }

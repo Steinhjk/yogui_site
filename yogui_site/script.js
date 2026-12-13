@@ -29,6 +29,22 @@ if (navbar) {
     onScroll();
 }
 
+// Instagram: un ícono, dos cuentas. Con ratón abre al pasar; con toque o teclado, al pulsar
+document.querySelectorAll('.ig-menu').forEach(menu => {
+    const toggle = menu.querySelector('.ig-menu__toggle');
+    toggle.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const open = menu.classList.toggle('is-open');
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+});
+const closeIgMenus = () => document.querySelectorAll('.ig-menu.is-open').forEach(menu => {
+    menu.classList.remove('is-open');
+    menu.querySelector('.ig-menu__toggle').setAttribute('aria-expanded', 'false');
+});
+document.addEventListener('click', (e) => { if (!e.target.closest('.ig-menu')) closeIgMenus(); });
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeIgMenus(); });
+
 // ---------- 2. Modales ----------
 function openModal(modalId) {
     const modal = document.getElementById(`modal-${modalId}`);
