@@ -2083,3 +2083,69 @@ footer .footer-note + .footer-copy {
         left: 1rem;
     }
 }
+
+/* Fichas de tienda a la medida de las de servicios */
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.product-grid .card--product {
+    flex: 0 1 350px;
+    max-width: 350px;
+    margin: 0;
+    text-align: center;
+}
+
+.product-grid .product-media img {
+    aspect-ratio: 16 / 10;
+}
+
+.product-grid .product-media .tag {
+    left: 50%;
+    bottom: 0.75rem;
+    transform: translateX(-50%);
+    white-space: nowrap;
+    font-size: 0.65rem;
+}
+
+.product-grid .product-body {
+    padding: 1.25rem 1.75rem 1.5rem;
+}
+
+.product-grid .card--product h2 {
+    font-size: 1.35rem;
+}
+
+.product-grid .product-tagline {
+    margin: 0.25rem 0 0.6rem;
+    font-size: 1rem;
+}
+
+.product-grid .product-buy {
+    margin-top: 1rem;
+    padding-top: 0.9rem;
+}
+
+.product-grid .product-buy .price {
+    font-size: 1.15rem;
+}
+
+.product-grid .product-actions {
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.6rem;
+    padding-top: 1rem;
+}
+
+.product-grid .product-actions .btn--secondary {
+    padding: 0.6rem 1.25rem;
+    font-size: var(--fs-xs);
+}
+
+.product-media img {
+    display: block;
+    height: auto;
+}
