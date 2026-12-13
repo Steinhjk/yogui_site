@@ -885,9 +885,11 @@ a.card:hover,
 }
 
 .product-buy .price {
-    font-family: var(--font-serif);
-    font-size: 1.9rem;
-    font-weight: 600;
+    font-family: var(--font-sans);
+    font-size: 1.45rem;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    font-variant-numeric: lining-nums tabular-nums;
     color: var(--text);
 }
 
@@ -1958,4 +1960,33 @@ a.card:hover,
 
 .soft-notice--inline .eyebrow {
     margin-bottom: 0.35rem;
+}
+
+.team__row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+    width: 100%;
+    align-items: stretch;
+}
+
+.team__row > .card--person {
+    max-width: none;
+}
+
+.card--network > p:not(.eyebrow) {
+    max-width: 520px;
+    margin-inline: auto;
+}
+
+/* En móvil Victoria va primero y los marcadores debajo, lado a lado */
+@media (max-width: 700px) {
+    .team__row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .team__row > .card--lift {
+        grid-column: 1 / -1;
+        order: -1;
+    }
 }
