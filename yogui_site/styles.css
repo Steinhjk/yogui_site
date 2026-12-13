@@ -1649,3 +1649,29 @@ a.card:hover,
 .card--person.is-pending h3:last-child {
     margin-bottom: 0;
 }
+
+/* Nuestro Equipo: La primavera, de Botticelli (dominio público) */
+.bg-primavera {
+    --veil: linear-gradient(rgba(13, 13, 12, 0.5), rgba(13, 13, 12, 0.68));
+    background-image: url('assets/images/equipo_bg.webp');
+    background-position: center 30%;
+}
+
+/* Testimonios sobre el jardín: la tarjeta es un vidrio oscuro que deja ver la obra,
+   sin el tono oliva ni el borde dorado que la hacían verse sobrepuesta */
+.bg-garden .card--quote,
+.bg-primavera .card {
+    background: linear-gradient(rgba(13, 13, 12, 0.5), rgba(13, 13, 12, 0.3));
+    border-color: rgba(240, 230, 210, 0.1);
+    backdrop-filter: blur(3px);
+    box-shadow: none;
+}
+
+.bg-garden .card--quote .quote,
+.bg-garden .section-title,
+.bg-garden .section-lead,
+.bg-primavera .section-title,
+.bg-primavera .section-lead,
+.bg-primavera .team-cta {
+    text-shadow: 0 1px 12px rgba(0, 0, 0, 0.75);
+}
