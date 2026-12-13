@@ -2149,3 +2149,10 @@ footer .footer-note + .footer-copy {
     display: block;
     height: auto;
 }
+
+.footer-place {
+    margin-bottom: 0.5rem;
+    font-size: var(--fs-xs);
+    letter-spacing: 0.06em;
+    color: var(--text-soft);
+}
