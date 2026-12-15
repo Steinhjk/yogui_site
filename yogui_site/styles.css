@@ -2156,3 +2156,10 @@ footer .footer-note + .footer-copy {
     letter-spacing: 0.06em;
     color: var(--text-soft);
 }
+
+.person-blank {
+    margin: 0;
+    font-family: var(--font-serif);
+    font-size: var(--fs-md);
+    color: var(--text);
+}
